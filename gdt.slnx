@@ -19,7 +19,15 @@
 		<Project Path="gresource/tscn2/test/test.csproj"/>
 		<Project Path="gresource/tscn2/test_godotproject/test_godotproject.csproj"/>
 	</Folder>
+	<Folder Name="/gresource/tscn3/">
+		<Project Path="gresource/tscn3/benchmark/benchmark.csproj"/>
+		<Project Path="gresource/tscn3/parser3/parser3.csproj"/>
+		<Project Path="gresource/tscn3/test/test.csproj"/>
+	</Folder>
 	<Folder Name="/gresource/scn/">
-		<!--<Project Path="gresource/scn/viewscn/viewscn.csproj"/>-->
+		<Project Path="gresource/scn/viewscn/viewscn.csproj"/>
+	</Folder>
+	<Folder Name="/gresource/forastro/">
+		<Project Path="gresource/forastro/data/data.csproj"/>
 	</Folder>
 </Solution>

@@ -1,7 +1,5 @@
 [gd_scene format=3 uid="uid://b65xb53epff8i"]
 
-[ext_resource type="Script" uid="uid://wcbyjfxycs8t" path="res://src/temp/TempButton.cs" id="1_s80d8"]
-
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_s80d8"]
 albedo_color = Color(0.062030405, 0.30777705, 0.4078194, 1)
 metallic = 0.1
@@ -10,7 +8,6 @@ emission_enabled = true
 emission = Color(0.44468936, 0.46204126, 0.4694441, 1)
 
 [node name="node" type="Node" unique_id=1720477395]
-script = ExtResource("1_s80d8")
 
 [node name="Box" type="CSGBox3D" parent="." unique_id=135500174]
 transform = Transform3D(1.4142134, 0, -1.4142134, 0, 2, 0, 1.4142134, 0, 1.4142134, 0, 0, 0)

@@ -1,0 +1,5 @@
+﻿{
+	"scripts": {
+		"benchmark": "dotnet run -c Release"
+	}
+}

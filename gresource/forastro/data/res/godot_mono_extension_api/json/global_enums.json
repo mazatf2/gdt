@@ -1,0 +1,2202 @@
+[
+	{
+		"name": "Side",
+		"is_bitfield": false,
+		"values": [
+			{
+				"name": "SIDE_LEFT",
+				"value": 0
+			},
+			{
+				"name": "SIDE_TOP",
+				"value": 1
+			},
+			{
+				"name": "SIDE_RIGHT",
+				"value": 2
+			},
+			{
+				"name": "SIDE_BOTTOM",
+				"value": 3
+			}
+		]
+	},
+	{
+		"name": "Corner",
+		"is_bitfield": false,
+		"values": [
+			{
+				"name": "CORNER_TOP_LEFT",
+				"value": 0
+			},
+			{
+				"name": "CORNER_TOP_RIGHT",
+				"value": 1
+			},
+			{
+				"name": "CORNER_BOTTOM_RIGHT",
+				"value": 2
+			},
+			{
+				"name": "CORNER_BOTTOM_LEFT",
+				"value": 3
+			}
+		]
+	},
+	{
+		"name": "Orientation",
+		"is_bitfield": false,
+		"values": [
+			{
+				"name": "VERTICAL",
+				"value": 1
+			},
+			{
+				"name": "HORIZONTAL",
+				"value": 0
+			}
+		]
+	},
+	{
+		"name": "ClockDirection",
+		"is_bitfield": false,
+		"values": [
+			{
+				"name": "CLOCKWISE",
+				"value": 0
+			},
+			{
+				"name": "COUNTERCLOCKWISE",
+				"value": 1
+			}
+		]
+	},
+	{
+		"name": "HorizontalAlignment",
+		"is_bitfield": false,
+		"values": [
+			{
+				"name": "HORIZONTAL_ALIGNMENT_LEFT",
+				"value": 0
+			},
+			{
+				"name": "HORIZONTAL_ALIGNMENT_CENTER",
+				"value": 1
+			},
+			{
+				"name": "HORIZONTAL_ALIGNMENT_RIGHT",
+				"value": 2
+			},
+			{
+				"name": "HORIZONTAL_ALIGNMENT_FILL",
+				"value": 3
+			}
+		]
+	},
+	{
+		"name": "VerticalAlignment",
+		"is_bitfield": false,
+		"values": [
+			{
+				"name": "VERTICAL_ALIGNMENT_TOP",
+				"value": 0
+			},
+			{
+				"name": "VERTICAL_ALIGNMENT_CENTER",
+				"value": 1
+			},
+			{
+				"name": "VERTICAL_ALIGNMENT_BOTTOM",
+				"value": 2
+			},
+			{
+				"name": "VERTICAL_ALIGNMENT_FILL",
+				"value": 3
+			}
+		]
+	},
+	{
+		"name": "InlineAlignment",
+		"is_bitfield": false,
+		"values": [
+			{
+				"name": "INLINE_ALIGNMENT_TOP_TO",
+				"value": 0
+			},
+			{
+				"name": "INLINE_ALIGNMENT_CENTER_TO",
+				"value": 1
+			},
+			{
+				"name": "INLINE_ALIGNMENT_BASELINE_TO",
+				"value": 3
+			},
+			{
+				"name": "INLINE_ALIGNMENT_BOTTOM_TO",
+				"value": 2
+			},
+			{
+				"name": "INLINE_ALIGNMENT_TO_TOP",
+				"value": 0
+			},
+			{
+				"name": "INLINE_ALIGNMENT_TO_CENTER",
+				"value": 4
+			},
+			{
+				"name": "INLINE_ALIGNMENT_TO_BASELINE",
+				"value": 8
+			},
+			{
+				"name": "INLINE_ALIGNMENT_TO_BOTTOM",
+				"value": 12
+			},
+			{
+				"name": "INLINE_ALIGNMENT_TOP",
+				"value": 0
+			},
+			{
+				"name": "INLINE_ALIGNMENT_CENTER",
+				"value": 5
+			},
+			{
+				"name": "INLINE_ALIGNMENT_BOTTOM",
+				"value": 14
+			},
+			{
+				"name": "INLINE_ALIGNMENT_IMAGE_MASK",
+				"value": 3
+			},
+			{
+				"name": "INLINE_ALIGNMENT_TEXT_MASK",
+				"value": 12
+			}
+		]
+	},
+	{
+		"name": "EulerOrder",
+		"is_bitfield": false,
+		"values": [
+			{
+				"name": "EULER_ORDER_XYZ",
+				"value": 0
+			},
+			{
+				"name": "EULER_ORDER_XZY",
+				"value": 1
+			},
+			{
+				"name": "EULER_ORDER_YXZ",
+				"value": 2
+			},
+			{
+				"name": "EULER_ORDER_YZX",
+				"value": 3
+			},
+			{
+				"name": "EULER_ORDER_ZXY",
+				"value": 4
+			},
+			{
+				"name": "EULER_ORDER_ZYX",
+				"value": 5
+			}
+		]
+	},
+	{
+		"name": "Key",
+		"is_bitfield": false,
+		"values": [
+			{
+				"name": "KEY_NONE",
+				"value": 0
+			},
+			{
+				"name": "KEY_SPECIAL",
+				"value": 4194304
+			},
+			{
+				"name": "KEY_ESCAPE",
+				"value": 4194305
+			},
+			{
+				"name": "KEY_TAB",
+				"value": 4194306
+			},
+			{
+				"name": "KEY_BACKTAB",
+				"value": 4194307
+			},
+			{
+				"name": "KEY_BACKSPACE",
+				"value": 4194308
+			},
+			{
+				"name": "KEY_ENTER",
+				"value": 4194309
+			},
+			{
+				"name": "KEY_KP_ENTER",
+				"value": 4194310
+			},
+			{
+				"name": "KEY_INSERT",
+				"value": 4194311
+			},
+			{
+				"name": "KEY_DELETE",
+				"value": 4194312
+			},
+			{
+				"name": "KEY_PAUSE",
+				"value": 4194313
+			},
+			{
+				"name": "KEY_PRINT",
+				"value": 4194314
+			},
+			{
+				"name": "KEY_SYSREQ",
+				"value": 4194315
+			},
+			{
+				"name": "KEY_CLEAR",
+				"value": 4194316
+			},
+			{
+				"name": "KEY_HOME",
+				"value": 4194317
+			},
+			{
+				"name": "KEY_END",
+				"value": 4194318
+			},
+			{
+				"name": "KEY_LEFT",
+				"value": 4194319
+			},
+			{
+				"name": "KEY_UP",
+				"value": 4194320
+			},
+			{
+				"name": "KEY_RIGHT",
+				"value": 4194321
+			},
+			{
+				"name": "KEY_DOWN",
+				"value": 4194322
+			},
+			{
+				"name": "KEY_PAGEUP",
+				"value": 4194323
+			},
+			{
+				"name": "KEY_PAGEDOWN",
+				"value": 4194324
+			},
+			{
+				"name": "KEY_SHIFT",
+				"value": 4194325
+			},
+			{
+				"name": "KEY_CTRL",
+				"value": 4194326
+			},
+			{
+				"name": "KEY_META",
+				"value": 4194327
+			},
+			{
+				"name": "KEY_ALT",
+				"value": 4194328
+			},
+			{
+				"name": "KEY_CAPSLOCK",
+				"value": 4194329
+			},
+			{
+				"name": "KEY_NUMLOCK",
+				"value": 4194330
+			},
+			{
+				"name": "KEY_SCROLLLOCK",
+				"value": 4194331
+			},
+			{
+				"name": "KEY_F1",
+				"value": 4194332
+			},
+			{
+				"name": "KEY_F2",
+				"value": 4194333
+			},
+			{
+				"name": "KEY_F3",
+				"value": 4194334
+			},
+			{
+				"name": "KEY_F4",
+				"value": 4194335
+			},
+			{
+				"name": "KEY_F5",
+				"value": 4194336
+			},
+			{
+				"name": "KEY_F6",
+				"value": 4194337
+			},
+			{
+				"name": "KEY_F7",
+				"value": 4194338
+			},
+			{
+				"name": "KEY_F8",
+				"value": 4194339
+			},
+			{
+				"name": "KEY_F9",
+				"value": 4194340
+			},
+			{
+				"name": "KEY_F10",
+				"value": 4194341
+			},
+			{
+				"name": "KEY_F11",
+				"value": 4194342
+			},
+			{
+				"name": "KEY_F12",
+				"value": 4194343
+			},
+			{
+				"name": "KEY_F13",
+				"value": 4194344
+			},
+			{
+				"name": "KEY_F14",
+				"value": 4194345
+			},
+			{
+				"name": "KEY_F15",
+				"value": 4194346
+			},
+			{
+				"name": "KEY_F16",
+				"value": 4194347
+			},
+			{
+				"name": "KEY_F17",
+				"value": 4194348
+			},
+			{
+				"name": "KEY_F18",
+				"value": 4194349
+			},
+			{
+				"name": "KEY_F19",
+				"value": 4194350
+			},
+			{
+				"name": "KEY_F20",
+				"value": 4194351
+			},
+			{
+				"name": "KEY_F21",
+				"value": 4194352
+			},
+			{
+				"name": "KEY_F22",
+				"value": 4194353
+			},
+			{
+				"name": "KEY_F23",
+				"value": 4194354
+			},
+			{
+				"name": "KEY_F24",
+				"value": 4194355
+			},
+			{
+				"name": "KEY_F25",
+				"value": 4194356
+			},
+			{
+				"name": "KEY_F26",
+				"value": 4194357
+			},
+			{
+				"name": "KEY_F27",
+				"value": 4194358
+			},
+			{
+				"name": "KEY_F28",
+				"value": 4194359
+			},
+			{
+				"name": "KEY_F29",
+				"value": 4194360
+			},
+			{
+				"name": "KEY_F30",
+				"value": 4194361
+			},
+			{
+				"name": "KEY_F31",
+				"value": 4194362
+			},
+			{
+				"name": "KEY_F32",
+				"value": 4194363
+			},
+			{
+				"name": "KEY_F33",
+				"value": 4194364
+			},
+			{
+				"name": "KEY_F34",
+				"value": 4194365
+			},
+			{
+				"name": "KEY_F35",
+				"value": 4194366
+			},
+			{
+				"name": "KEY_KP_MULTIPLY",
+				"value": 4194433
+			},
+			{
+				"name": "KEY_KP_DIVIDE",
+				"value": 4194434
+			},
+			{
+				"name": "KEY_KP_SUBTRACT",
+				"value": 4194435
+			},
+			{
+				"name": "KEY_KP_PERIOD",
+				"value": 4194436
+			},
+			{
+				"name": "KEY_KP_ADD",
+				"value": 4194437
+			},
+			{
+				"name": "KEY_KP_0",
+				"value": 4194438
+			},
+			{
+				"name": "KEY_KP_1",
+				"value": 4194439
+			},
+			{
+				"name": "KEY_KP_2",
+				"value": 4194440
+			},
+			{
+				"name": "KEY_KP_3",
+				"value": 4194441
+			},
+			{
+				"name": "KEY_KP_4",
+				"value": 4194442
+			},
+			{
+				"name": "KEY_KP_5",
+				"value": 4194443
+			},
+			{
+				"name": "KEY_KP_6",
+				"value": 4194444
+			},
+			{
+				"name": "KEY_KP_7",
+				"value": 4194445
+			},
+			{
+				"name": "KEY_KP_8",
+				"value": 4194446
+			},
+			{
+				"name": "KEY_KP_9",
+				"value": 4194447
+			},
+			{
+				"name": "KEY_MENU",
+				"value": 4194370
+			},
+			{
+				"name": "KEY_HYPER",
+				"value": 4194371
+			},
+			{
+				"name": "KEY_HELP",
+				"value": 4194373
+			},
+			{
+				"name": "KEY_BACK",
+				"value": 4194376
+			},
+			{
+				"name": "KEY_FORWARD",
+				"value": 4194377
+			},
+			{
+				"name": "KEY_STOP",
+				"value": 4194378
+			},
+			{
+				"name": "KEY_REFRESH",
+				"value": 4194379
+			},
+			{
+				"name": "KEY_VOLUMEDOWN",
+				"value": 4194380
+			},
+			{
+				"name": "KEY_VOLUMEMUTE",
+				"value": 4194381
+			},
+			{
+				"name": "KEY_VOLUMEUP",
+				"value": 4194382
+			},
+			{
+				"name": "KEY_MEDIAPLAY",
+				"value": 4194388
+			},
+			{
+				"name": "KEY_MEDIASTOP",
+				"value": 4194389
+			},
+			{
+				"name": "KEY_MEDIAPREVIOUS",
+				"value": 4194390
+			},
+			{
+				"name": "KEY_MEDIANEXT",
+				"value": 4194391
+			},
+			{
+				"name": "KEY_MEDIARECORD",
+				"value": 4194392
+			},
+			{
+				"name": "KEY_HOMEPAGE",
+				"value": 4194393
+			},
+			{
+				"name": "KEY_FAVORITES",
+				"value": 4194394
+			},
+			{
+				"name": "KEY_SEARCH",
+				"value": 4194395
+			},
+			{
+				"name": "KEY_STANDBY",
+				"value": 4194396
+			},
+			{
+				"name": "KEY_OPENURL",
+				"value": 4194397
+			},
+			{
+				"name": "KEY_LAUNCHMAIL",
+				"value": 4194398
+			},
+			{
+				"name": "KEY_LAUNCHMEDIA",
+				"value": 4194399
+			},
+			{
+				"name": "KEY_LAUNCH0",
+				"value": 4194400
+			},
+			{
+				"name": "KEY_LAUNCH1",
+				"value": 4194401
+			},
+			{
+				"name": "KEY_LAUNCH2",
+				"value": 4194402
+			},
+			{
+				"name": "KEY_LAUNCH3",
+				"value": 4194403
+			},
+			{
+				"name": "KEY_LAUNCH4",
+				"value": 4194404
+			},
+			{
+				"name": "KEY_LAUNCH5",
+				"value": 4194405
+			},
+			{
+				"name": "KEY_LAUNCH6",
+				"value": 4194406
+			},
+			{
+				"name": "KEY_LAUNCH7",
+				"value": 4194407
+			},
+			{
+				"name": "KEY_LAUNCH8",
+				"value": 4194408
+			},
+			{
+				"name": "KEY_LAUNCH9",
+				"value": 4194409
+			},
+			{
+				"name": "KEY_LAUNCHA",
+				"value": 4194410
+			},
+			{
+				"name": "KEY_LAUNCHB",
+				"value": 4194411
+			},
+			{
+				"name": "KEY_LAUNCHC",
+				"value": 4194412
+			},
+			{
+				"name": "KEY_LAUNCHD",
+				"value": 4194413
+			},
+			{
+				"name": "KEY_LAUNCHE",
+				"value": 4194414
+			},
+			{
+				"name": "KEY_LAUNCHF",
+				"value": 4194415
+			},
+			{
+				"name": "KEY_GLOBE",
+				"value": 4194416
+			},
+			{
+				"name": "KEY_KEYBOARD",
+				"value": 4194417
+			},
+			{
+				"name": "KEY_JIS_EISU",
+				"value": 4194418
+			},
+			{
+				"name": "KEY_JIS_KANA",
+				"value": 4194419
+			},
+			{
+				"name": "KEY_UNKNOWN",
+				"value": 8388607
+			},
+			{
+				"name": "KEY_SPACE",
+				"value": 32
+			},
+			{
+				"name": "KEY_EXCLAM",
+				"value": 33
+			},
+			{
+				"name": "KEY_QUOTEDBL",
+				"value": 34
+			},
+			{
+				"name": "KEY_NUMBERSIGN",
+				"value": 35
+			},
+			{
+				"name": "KEY_DOLLAR",
+				"value": 36
+			},
+			{
+				"name": "KEY_PERCENT",
+				"value": 37
+			},
+			{
+				"name": "KEY_AMPERSAND",
+				"value": 38
+			},
+			{
+				"name": "KEY_APOSTROPHE",
+				"value": 39
+			},
+			{
+				"name": "KEY_PARENLEFT",
+				"value": 40
+			},
+			{
+				"name": "KEY_PARENRIGHT",
+				"value": 41
+			},
+			{
+				"name": "KEY_ASTERISK",
+				"value": 42
+			},
+			{
+				"name": "KEY_PLUS",
+				"value": 43
+			},
+			{
+				"name": "KEY_COMMA",
+				"value": 44
+			},
+			{
+				"name": "KEY_MINUS",
+				"value": 45
+			},
+			{
+				"name": "KEY_PERIOD",
+				"value": 46
+			},
+			{
+				"name": "KEY_SLASH",
+				"value": 47
+			},
+			{
+				"name": "KEY_0",
+				"value": 48
+			},
+			{
+				"name": "KEY_1",
+				"value": 49
+			},
+			{
+				"name": "KEY_2",
+				"value": 50
+			},
+			{
+				"name": "KEY_3",
+				"value": 51
+			},
+			{
+				"name": "KEY_4",
+				"value": 52
+			},
+			{
+				"name": "KEY_5",
+				"value": 53
+			},
+			{
+				"name": "KEY_6",
+				"value": 54
+			},
+			{
+				"name": "KEY_7",
+				"value": 55
+			},
+			{
+				"name": "KEY_8",
+				"value": 56
+			},
+			{
+				"name": "KEY_9",
+				"value": 57
+			},
+			{
+				"name": "KEY_COLON",
+				"value": 58
+			},
+			{
+				"name": "KEY_SEMICOLON",
+				"value": 59
+			},
+			{
+				"name": "KEY_LESS",
+				"value": 60
+			},
+			{
+				"name": "KEY_EQUAL",
+				"value": 61
+			},
+			{
+				"name": "KEY_GREATER",
+				"value": 62
+			},
+			{
+				"name": "KEY_QUESTION",
+				"value": 63
+			},
+			{
+				"name": "KEY_AT",
+				"value": 64
+			},
+			{
+				"name": "KEY_A",
+				"value": 65
+			},
+			{
+				"name": "KEY_B",
+				"value": 66
+			},
+			{
+				"name": "KEY_C",
+				"value": 67
+			},
+			{
+				"name": "KEY_D",
+				"value": 68
+			},
+			{
+				"name": "KEY_E",
+				"value": 69
+			},
+			{
+				"name": "KEY_F",
+				"value": 70
+			},
+			{
+				"name": "KEY_G",
+				"value": 71
+			},
+			{
+				"name": "KEY_H",
+				"value": 72
+			},
+			{
+				"name": "KEY_I",
+				"value": 73
+			},
+			{
+				"name": "KEY_J",
+				"value": 74
+			},
+			{
+				"name": "KEY_K",
+				"value": 75
+			},
+			{
+				"name": "KEY_L",
+				"value": 76
+			},
+			{
+				"name": "KEY_M",
+				"value": 77
+			},
+			{
+				"name": "KEY_N",
+				"value": 78
+			},
+			{
+				"name": "KEY_O",
+				"value": 79
+			},
+			{
+				"name": "KEY_P",
+				"value": 80
+			},
+			{
+				"name": "KEY_Q",
+				"value": 81
+			},
+			{
+				"name": "KEY_R",
+				"value": 82
+			},
+			{
+				"name": "KEY_S",
+				"value": 83
+			},
+			{
+				"name": "KEY_T",
+				"value": 84
+			},
+			{
+				"name": "KEY_U",
+				"value": 85
+			},
+			{
+				"name": "KEY_V",
+				"value": 86
+			},
+			{
+				"name": "KEY_W",
+				"value": 87
+			},
+			{
+				"name": "KEY_X",
+				"value": 88
+			},
+			{
+				"name": "KEY_Y",
+				"value": 89
+			},
+			{
+				"name": "KEY_Z",
+				"value": 90
+			},
+			{
+				"name": "KEY_BRACKETLEFT",
+				"value": 91
+			},
+			{
+				"name": "KEY_BACKSLASH",
+				"value": 92
+			},
+			{
+				"name": "KEY_BRACKETRIGHT",
+				"value": 93
+			},
+			{
+				"name": "KEY_ASCIICIRCUM",
+				"value": 94
+			},
+			{
+				"name": "KEY_UNDERSCORE",
+				"value": 95
+			},
+			{
+				"name": "KEY_QUOTELEFT",
+				"value": 96
+			},
+			{
+				"name": "KEY_BRACELEFT",
+				"value": 123
+			},
+			{
+				"name": "KEY_BAR",
+				"value": 124
+			},
+			{
+				"name": "KEY_BRACERIGHT",
+				"value": 125
+			},
+			{
+				"name": "KEY_ASCIITILDE",
+				"value": 126
+			},
+			{
+				"name": "KEY_YEN",
+				"value": 165
+			},
+			{
+				"name": "KEY_SECTION",
+				"value": 167
+			}
+		]
+	},
+	{
+		"name": "KeyModifierMask",
+		"is_bitfield": true,
+		"values": [
+			{
+				"name": "KEY_CODE_MASK",
+				"value": 8388607
+			},
+			{
+				"name": "KEY_MODIFIER_MASK",
+				"value": 2130706432
+			},
+			{
+				"name": "KEY_MASK_CMD_OR_CTRL",
+				"value": 16777216
+			},
+			{
+				"name": "KEY_MASK_SHIFT",
+				"value": 33554432
+			},
+			{
+				"name": "KEY_MASK_ALT",
+				"value": 67108864
+			},
+			{
+				"name": "KEY_MASK_META",
+				"value": 134217728
+			},
+			{
+				"name": "KEY_MASK_CTRL",
+				"value": 268435456
+			},
+			{
+				"name": "KEY_MASK_KPAD",
+				"value": 536870912
+			},
+			{
+				"name": "KEY_MASK_GROUP_SWITCH",
+				"value": 1073741824
+			}
+		]
+	},
+	{
+		"name": "KeyLocation",
+		"is_bitfield": false,
+		"values": [
+			{
+				"name": "KEY_LOCATION_UNSPECIFIED",
+				"value": 0
+			},
+			{
+				"name": "KEY_LOCATION_LEFT",
+				"value": 1
+			},
+			{
+				"name": "KEY_LOCATION_RIGHT",
+				"value": 2
+			}
+		]
+	},
+	{
+		"name": "MouseButton",
+		"is_bitfield": false,
+		"values": [
+			{
+				"name": "MOUSE_BUTTON_NONE",
+				"value": 0
+			},
+			{
+				"name": "MOUSE_BUTTON_LEFT",
+				"value": 1
+			},
+			{
+				"name": "MOUSE_BUTTON_RIGHT",
+				"value": 2
+			},
+			{
+				"name": "MOUSE_BUTTON_MIDDLE",
+				"value": 3
+			},
+			{
+				"name": "MOUSE_BUTTON_WHEEL_UP",
+				"value": 4
+			},
+			{
+				"name": "MOUSE_BUTTON_WHEEL_DOWN",
+				"value": 5
+			},
+			{
+				"name": "MOUSE_BUTTON_WHEEL_LEFT",
+				"value": 6
+			},
+			{
+				"name": "MOUSE_BUTTON_WHEEL_RIGHT",
+				"value": 7
+			},
+			{
+				"name": "MOUSE_BUTTON_XBUTTON1",
+				"value": 8
+			},
+			{
+				"name": "MOUSE_BUTTON_XBUTTON2",
+				"value": 9
+			}
+		]
+	},
+	{
+		"name": "MouseButtonMask",
+		"is_bitfield": true,
+		"values": [
+			{
+				"name": "MOUSE_BUTTON_MASK_LEFT",
+				"value": 1
+			},
+			{
+				"name": "MOUSE_BUTTON_MASK_RIGHT",
+				"value": 2
+			},
+			{
+				"name": "MOUSE_BUTTON_MASK_MIDDLE",
+				"value": 4
+			},
+			{
+				"name": "MOUSE_BUTTON_MASK_MB_XBUTTON1",
+				"value": 128
+			},
+			{
+				"name": "MOUSE_BUTTON_MASK_MB_XBUTTON2",
+				"value": 256
+			}
+		]
+	},
+	{
+		"name": "JoyButton",
+		"is_bitfield": false,
+		"values": [
+			{
+				"name": "JOY_BUTTON_INVALID",
+				"value": -1
+			},
+			{
+				"name": "JOY_BUTTON_A",
+				"value": 0
+			},
+			{
+				"name": "JOY_BUTTON_B",
+				"value": 1
+			},
+			{
+				"name": "JOY_BUTTON_X",
+				"value": 2
+			},
+			{
+				"name": "JOY_BUTTON_Y",
+				"value": 3
+			},
+			{
+				"name": "JOY_BUTTON_BACK",
+				"value": 4
+			},
+			{
+				"name": "JOY_BUTTON_GUIDE",
+				"value": 5
+			},
+			{
+				"name": "JOY_BUTTON_START",
+				"value": 6
+			},
+			{
+				"name": "JOY_BUTTON_LEFT_STICK",
+				"value": 7
+			},
+			{
+				"name": "JOY_BUTTON_RIGHT_STICK",
+				"value": 8
+			},
+			{
+				"name": "JOY_BUTTON_LEFT_SHOULDER",
+				"value": 9
+			},
+			{
+				"name": "JOY_BUTTON_RIGHT_SHOULDER",
+				"value": 10
+			},
+			{
+				"name": "JOY_BUTTON_DPAD_UP",
+				"value": 11
+			},
+			{
+				"name": "JOY_BUTTON_DPAD_DOWN",
+				"value": 12
+			},
+			{
+				"name": "JOY_BUTTON_DPAD_LEFT",
+				"value": 13
+			},
+			{
+				"name": "JOY_BUTTON_DPAD_RIGHT",
+				"value": 14
+			},
+			{
+				"name": "JOY_BUTTON_MISC1",
+				"value": 15
+			},
+			{
+				"name": "JOY_BUTTON_PADDLE1",
+				"value": 16
+			},
+			{
+				"name": "JOY_BUTTON_PADDLE2",
+				"value": 17
+			},
+			{
+				"name": "JOY_BUTTON_PADDLE3",
+				"value": 18
+			},
+			{
+				"name": "JOY_BUTTON_PADDLE4",
+				"value": 19
+			},
+			{
+				"name": "JOY_BUTTON_TOUCHPAD",
+				"value": 20
+			},
+			{
+				"name": "JOY_BUTTON_MISC2",
+				"value": 21
+			},
+			{
+				"name": "JOY_BUTTON_MISC3",
+				"value": 22
+			},
+			{
+				"name": "JOY_BUTTON_MISC4",
+				"value": 23
+			},
+			{
+				"name": "JOY_BUTTON_MISC5",
+				"value": 24
+			},
+			{
+				"name": "JOY_BUTTON_MISC6",
+				"value": 25
+			},
+			{
+				"name": "JOY_BUTTON_SDL_MAX",
+				"value": 26
+			},
+			{
+				"name": "JOY_BUTTON_MAX",
+				"value": 128
+			}
+		]
+	},
+	{
+		"name": "JoyAxis",
+		"is_bitfield": false,
+		"values": [
+			{
+				"name": "JOY_AXIS_INVALID",
+				"value": -1
+			},
+			{
+				"name": "JOY_AXIS_LEFT_X",
+				"value": 0
+			},
+			{
+				"name": "JOY_AXIS_LEFT_Y",
+				"value": 1
+			},
+			{
+				"name": "JOY_AXIS_RIGHT_X",
+				"value": 2
+			},
+			{
+				"name": "JOY_AXIS_RIGHT_Y",
+				"value": 3
+			},
+			{
+				"name": "JOY_AXIS_TRIGGER_LEFT",
+				"value": 4
+			},
+			{
+				"name": "JOY_AXIS_TRIGGER_RIGHT",
+				"value": 5
+			},
+			{
+				"name": "JOY_AXIS_SDL_MAX",
+				"value": 6
+			},
+			{
+				"name": "JOY_AXIS_MAX",
+				"value": 10
+			}
+		]
+	},
+	{
+		"name": "MIDIMessage",
+		"is_bitfield": false,
+		"values": [
+			{
+				"name": "MIDI_MESSAGE_NONE",
+				"value": 0
+			},
+			{
+				"name": "MIDI_MESSAGE_NOTE_OFF",
+				"value": 8
+			},
+			{
+				"name": "MIDI_MESSAGE_NOTE_ON",
+				"value": 9
+			},
+			{
+				"name": "MIDI_MESSAGE_AFTERTOUCH",
+				"value": 10
+			},
+			{
+				"name": "MIDI_MESSAGE_CONTROL_CHANGE",
+				"value": 11
+			},
+			{
+				"name": "MIDI_MESSAGE_PROGRAM_CHANGE",
+				"value": 12
+			},
+			{
+				"name": "MIDI_MESSAGE_CHANNEL_PRESSURE",
+				"value": 13
+			},
+			{
+				"name": "MIDI_MESSAGE_PITCH_BEND",
+				"value": 14
+			},
+			{
+				"name": "MIDI_MESSAGE_SYSTEM_EXCLUSIVE",
+				"value": 240
+			},
+			{
+				"name": "MIDI_MESSAGE_QUARTER_FRAME",
+				"value": 241
+			},
+			{
+				"name": "MIDI_MESSAGE_SONG_POSITION_POINTER",
+				"value": 242
+			},
+			{
+				"name": "MIDI_MESSAGE_SONG_SELECT",
+				"value": 243
+			},
+			{
+				"name": "MIDI_MESSAGE_TUNE_REQUEST",
+				"value": 246
+			},
+			{
+				"name": "MIDI_MESSAGE_TIMING_CLOCK",
+				"value": 248
+			},
+			{
+				"name": "MIDI_MESSAGE_START",
+				"value": 250
+			},
+			{
+				"name": "MIDI_MESSAGE_CONTINUE",
+				"value": 251
+			},
+			{
+				"name": "MIDI_MESSAGE_STOP",
+				"value": 252
+			},
+			{
+				"name": "MIDI_MESSAGE_ACTIVE_SENSING",
+				"value": 254
+			},
+			{
+				"name": "MIDI_MESSAGE_SYSTEM_RESET",
+				"value": 255
+			}
+		]
+	},
+	{
+		"name": "Error",
+		"is_bitfield": false,
+		"values": [
+			{
+				"name": "OK",
+				"value": 0
+			},
+			{
+				"name": "FAILED",
+				"value": 1
+			},
+			{
+				"name": "ERR_UNAVAILABLE",
+				"value": 2
+			},
+			{
+				"name": "ERR_UNCONFIGURED",
+				"value": 3
+			},
+			{
+				"name": "ERR_UNAUTHORIZED",
+				"value": 4
+			},
+			{
+				"name": "ERR_PARAMETER_RANGE_ERROR",
+				"value": 5
+			},
+			{
+				"name": "ERR_OUT_OF_MEMORY",
+				"value": 6
+			},
+			{
+				"name": "ERR_FILE_NOT_FOUND",
+				"value": 7
+			},
+			{
+				"name": "ERR_FILE_BAD_DRIVE",
+				"value": 8
+			},
+			{
+				"name": "ERR_FILE_BAD_PATH",
+				"value": 9
+			},
+			{
+				"name": "ERR_FILE_NO_PERMISSION",
+				"value": 10
+			},
+			{
+				"name": "ERR_FILE_ALREADY_IN_USE",
+				"value": 11
+			},
+			{
+				"name": "ERR_FILE_CANT_OPEN",
+				"value": 12
+			},
+			{
+				"name": "ERR_FILE_CANT_WRITE",
+				"value": 13
+			},
+			{
+				"name": "ERR_FILE_CANT_READ",
+				"value": 14
+			},
+			{
+				"name": "ERR_FILE_UNRECOGNIZED",
+				"value": 15
+			},
+			{
+				"name": "ERR_FILE_CORRUPT",
+				"value": 16
+			},
+			{
+				"name": "ERR_FILE_MISSING_DEPENDENCIES",
+				"value": 17
+			},
+			{
+				"name": "ERR_FILE_EOF",
+				"value": 18
+			},
+			{
+				"name": "ERR_CANT_OPEN",
+				"value": 19
+			},
+			{
+				"name": "ERR_CANT_CREATE",
+				"value": 20
+			},
+			{
+				"name": "ERR_QUERY_FAILED",
+				"value": 21
+			},
+			{
+				"name": "ERR_ALREADY_IN_USE",
+				"value": 22
+			},
+			{
+				"name": "ERR_LOCKED",
+				"value": 23
+			},
+			{
+				"name": "ERR_TIMEOUT",
+				"value": 24
+			},
+			{
+				"name": "ERR_CANT_CONNECT",
+				"value": 25
+			},
+			{
+				"name": "ERR_CANT_RESOLVE",
+				"value": 26
+			},
+			{
+				"name": "ERR_CONNECTION_ERROR",
+				"value": 27
+			},
+			{
+				"name": "ERR_CANT_ACQUIRE_RESOURCE",
+				"value": 28
+			},
+			{
+				"name": "ERR_CANT_FORK",
+				"value": 29
+			},
+			{
+				"name": "ERR_INVALID_DATA",
+				"value": 30
+			},
+			{
+				"name": "ERR_INVALID_PARAMETER",
+				"value": 31
+			},
+			{
+				"name": "ERR_ALREADY_EXISTS",
+				"value": 32
+			},
+			{
+				"name": "ERR_DOES_NOT_EXIST",
+				"value": 33
+			},
+			{
+				"name": "ERR_DATABASE_CANT_READ",
+				"value": 34
+			},
+			{
+				"name": "ERR_DATABASE_CANT_WRITE",
+				"value": 35
+			},
+			{
+				"name": "ERR_COMPILATION_FAILED",
+				"value": 36
+			},
+			{
+				"name": "ERR_METHOD_NOT_FOUND",
+				"value": 37
+			},
+			{
+				"name": "ERR_LINK_FAILED",
+				"value": 38
+			},
+			{
+				"name": "ERR_SCRIPT_FAILED",
+				"value": 39
+			},
+			{
+				"name": "ERR_CYCLIC_LINK",
+				"value": 40
+			},
+			{
+				"name": "ERR_INVALID_DECLARATION",
+				"value": 41
+			},
+			{
+				"name": "ERR_DUPLICATE_SYMBOL",
+				"value": 42
+			},
+			{
+				"name": "ERR_PARSE_ERROR",
+				"value": 43
+			},
+			{
+				"name": "ERR_BUSY",
+				"value": 44
+			},
+			{
+				"name": "ERR_SKIP",
+				"value": 45
+			},
+			{
+				"name": "ERR_HELP",
+				"value": 46
+			},
+			{
+				"name": "ERR_BUG",
+				"value": 47
+			},
+			{
+				"name": "ERR_PRINTER_ON_FIRE",
+				"value": 48
+			}
+		]
+	},
+	{
+		"name": "PropertyHint",
+		"is_bitfield": false,
+		"values": [
+			{
+				"name": "PROPERTY_HINT_NONE",
+				"value": 0
+			},
+			{
+				"name": "PROPERTY_HINT_RANGE",
+				"value": 1
+			},
+			{
+				"name": "PROPERTY_HINT_ENUM",
+				"value": 2
+			},
+			{
+				"name": "PROPERTY_HINT_ENUM_SUGGESTION",
+				"value": 3
+			},
+			{
+				"name": "PROPERTY_HINT_EXP_EASING",
+				"value": 4
+			},
+			{
+				"name": "PROPERTY_HINT_LINK",
+				"value": 5
+			},
+			{
+				"name": "PROPERTY_HINT_FLAGS",
+				"value": 6
+			},
+			{
+				"name": "PROPERTY_HINT_LAYERS_2D_RENDER",
+				"value": 7
+			},
+			{
+				"name": "PROPERTY_HINT_LAYERS_2D_PHYSICS",
+				"value": 8
+			},
+			{
+				"name": "PROPERTY_HINT_LAYERS_2D_NAVIGATION",
+				"value": 9
+			},
+			{
+				"name": "PROPERTY_HINT_LAYERS_3D_RENDER",
+				"value": 10
+			},
+			{
+				"name": "PROPERTY_HINT_LAYERS_3D_PHYSICS",
+				"value": 11
+			},
+			{
+				"name": "PROPERTY_HINT_LAYERS_3D_NAVIGATION",
+				"value": 12
+			},
+			{
+				"name": "PROPERTY_HINT_LAYERS_AVOIDANCE",
+				"value": 37
+			},
+			{
+				"name": "PROPERTY_HINT_FILE",
+				"value": 13
+			},
+			{
+				"name": "PROPERTY_HINT_DIR",
+				"value": 14
+			},
+			{
+				"name": "PROPERTY_HINT_GLOBAL_FILE",
+				"value": 15
+			},
+			{
+				"name": "PROPERTY_HINT_GLOBAL_DIR",
+				"value": 16
+			},
+			{
+				"name": "PROPERTY_HINT_RESOURCE_TYPE",
+				"value": 17
+			},
+			{
+				"name": "PROPERTY_HINT_MULTILINE_TEXT",
+				"value": 18
+			},
+			{
+				"name": "PROPERTY_HINT_EXPRESSION",
+				"value": 19
+			},
+			{
+				"name": "PROPERTY_HINT_PLACEHOLDER_TEXT",
+				"value": 20
+			},
+			{
+				"name": "PROPERTY_HINT_COLOR_NO_ALPHA",
+				"value": 21
+			},
+			{
+				"name": "PROPERTY_HINT_OBJECT_ID",
+				"value": 22
+			},
+			{
+				"name": "PROPERTY_HINT_TYPE_STRING",
+				"value": 23
+			},
+			{
+				"name": "PROPERTY_HINT_NODE_PATH_TO_EDITED_NODE",
+				"value": 24
+			},
+			{
+				"name": "PROPERTY_HINT_OBJECT_TOO_BIG",
+				"value": 25
+			},
+			{
+				"name": "PROPERTY_HINT_NODE_PATH_VALID_TYPES",
+				"value": 26
+			},
+			{
+				"name": "PROPERTY_HINT_SAVE_FILE",
+				"value": 27
+			},
+			{
+				"name": "PROPERTY_HINT_GLOBAL_SAVE_FILE",
+				"value": 28
+			},
+			{
+				"name": "PROPERTY_HINT_INT_IS_OBJECTID",
+				"value": 29
+			},
+			{
+				"name": "PROPERTY_HINT_INT_IS_POINTER",
+				"value": 30
+			},
+			{
+				"name": "PROPERTY_HINT_ARRAY_TYPE",
+				"value": 31
+			},
+			{
+				"name": "PROPERTY_HINT_DICTIONARY_TYPE",
+				"value": 38
+			},
+			{
+				"name": "PROPERTY_HINT_LOCALE_ID",
+				"value": 32
+			},
+			{
+				"name": "PROPERTY_HINT_LOCALIZABLE_STRING",
+				"value": 33
+			},
+			{
+				"name": "PROPERTY_HINT_NODE_TYPE",
+				"value": 34
+			},
+			{
+				"name": "PROPERTY_HINT_HIDE_QUATERNION_EDIT",
+				"value": 35
+			},
+			{
+				"name": "PROPERTY_HINT_PASSWORD",
+				"value": 36
+			},
+			{
+				"name": "PROPERTY_HINT_TOOL_BUTTON",
+				"value": 39
+			},
+			{
+				"name": "PROPERTY_HINT_ONESHOT",
+				"value": 40
+			},
+			{
+				"name": "PROPERTY_HINT_GROUP_ENABLE",
+				"value": 42
+			},
+			{
+				"name": "PROPERTY_HINT_INPUT_NAME",
+				"value": 43
+			},
+			{
+				"name": "PROPERTY_HINT_FILE_PATH",
+				"value": 44
+			},
+			{
+				"name": "PROPERTY_HINT_MAX",
+				"value": 45
+			}
+		]
+	},
+	{
+		"name": "PropertyUsageFlags",
+		"is_bitfield": true,
+		"values": [
+			{
+				"name": "PROPERTY_USAGE_NONE",
+				"value": 0
+			},
+			{
+				"name": "PROPERTY_USAGE_STORAGE",
+				"value": 2
+			},
+			{
+				"name": "PROPERTY_USAGE_EDITOR",
+				"value": 4
+			},
+			{
+				"name": "PROPERTY_USAGE_INTERNAL",
+				"value": 8
+			},
+			{
+				"name": "PROPERTY_USAGE_CHECKABLE",
+				"value": 16
+			},
+			{
+				"name": "PROPERTY_USAGE_CHECKED",
+				"value": 32
+			},
+			{
+				"name": "PROPERTY_USAGE_GROUP",
+				"value": 64
+			},
+			{
+				"name": "PROPERTY_USAGE_CATEGORY",
+				"value": 128
+			},
+			{
+				"name": "PROPERTY_USAGE_SUBGROUP",
+				"value": 256
+			},
+			{
+				"name": "PROPERTY_USAGE_CLASS_IS_BITFIELD",
+				"value": 512
+			},
+			{
+				"name": "PROPERTY_USAGE_NO_INSTANCE_STATE",
+				"value": 1024
+			},
+			{
+				"name": "PROPERTY_USAGE_RESTART_IF_CHANGED",
+				"value": 2048
+			},
+			{
+				"name": "PROPERTY_USAGE_SCRIPT_VARIABLE",
+				"value": 4096
+			},
+			{
+				"name": "PROPERTY_USAGE_STORE_IF_NULL",
+				"value": 8192
+			},
+			{
+				"name": "PROPERTY_USAGE_UPDATE_ALL_IF_MODIFIED",
+				"value": 16384
+			},
+			{
+				"name": "PROPERTY_USAGE_SCRIPT_DEFAULT_VALUE",
+				"value": 32768
+			},
+			{
+				"name": "PROPERTY_USAGE_CLASS_IS_ENUM",
+				"value": 65536
+			},
+			{
+				"name": "PROPERTY_USAGE_NIL_IS_VARIANT",
+				"value": 131072
+			},
+			{
+				"name": "PROPERTY_USAGE_ARRAY",
+				"value": 262144
+			},
+			{
+				"name": "PROPERTY_USAGE_ALWAYS_DUPLICATE",
+				"value": 524288
+			},
+			{
+				"name": "PROPERTY_USAGE_NEVER_DUPLICATE",
+				"value": 1048576
+			},
+			{
+				"name": "PROPERTY_USAGE_HIGH_END_GFX",
+				"value": 2097152
+			},
+			{
+				"name": "PROPERTY_USAGE_NODE_PATH_FROM_SCENE_ROOT",
+				"value": 4194304
+			},
+			{
+				"name": "PROPERTY_USAGE_RESOURCE_NOT_PERSISTENT",
+				"value": 8388608
+			},
+			{
+				"name": "PROPERTY_USAGE_KEYING_INCREMENTS",
+				"value": 16777216
+			},
+			{
+				"name": "PROPERTY_USAGE_DEFERRED_SET_RESOURCE",
+				"value": 33554432
+			},
+			{
+				"name": "PROPERTY_USAGE_EDITOR_INSTANTIATE_OBJECT",
+				"value": 67108864
+			},
+			{
+				"name": "PROPERTY_USAGE_EDITOR_BASIC_SETTING",
+				"value": 134217728
+			},
+			{
+				"name": "PROPERTY_USAGE_READ_ONLY",
+				"value": 268435456
+			},
+			{
+				"name": "PROPERTY_USAGE_SECRET",
+				"value": 536870912
+			},
+			{
+				"name": "PROPERTY_USAGE_DEFAULT",
+				"value": 6
+			},
+			{
+				"name": "PROPERTY_USAGE_NO_EDITOR",
+				"value": 2
+			}
+		]
+	},
+	{
+		"name": "MethodFlags",
+		"is_bitfield": true,
+		"values": [
+			{
+				"name": "METHOD_FLAG_NORMAL",
+				"value": 1
+			},
+			{
+				"name": "METHOD_FLAG_EDITOR",
+				"value": 2
+			},
+			{
+				"name": "METHOD_FLAG_CONST",
+				"value": 4
+			},
+			{
+				"name": "METHOD_FLAG_VIRTUAL",
+				"value": 8
+			},
+			{
+				"name": "METHOD_FLAG_VARARG",
+				"value": 16
+			},
+			{
+				"name": "METHOD_FLAG_STATIC",
+				"value": 32
+			},
+			{
+				"name": "METHOD_FLAG_OBJECT_CORE",
+				"value": 64
+			},
+			{
+				"name": "METHOD_FLAG_VIRTUAL_REQUIRED",
+				"value": 128
+			},
+			{
+				"name": "METHOD_FLAGS_DEFAULT",
+				"value": 1
+			}
+		]
+	},
+	{
+		"name": "Variant.Type",
+		"is_bitfield": false,
+		"values": [
+			{
+				"name": "TYPE_NIL",
+				"value": 0
+			},
+			{
+				"name": "TYPE_BOOL",
+				"value": 1
+			},
+			{
+				"name": "TYPE_INT",
+				"value": 2
+			},
+			{
+				"name": "TYPE_FLOAT",
+				"value": 3
+			},
+			{
+				"name": "TYPE_STRING",
+				"value": 4
+			},
+			{
+				"name": "TYPE_VECTOR2",
+				"value": 5
+			},
+			{
+				"name": "TYPE_VECTOR2I",
+				"value": 6
+			},
+			{
+				"name": "TYPE_RECT2",
+				"value": 7
+			},
+			{
+				"name": "TYPE_RECT2I",
+				"value": 8
+			},
+			{
+				"name": "TYPE_VECTOR3",
+				"value": 9
+			},
+			{
+				"name": "TYPE_VECTOR3I",
+				"value": 10
+			},
+			{
+				"name": "TYPE_TRANSFORM2D",
+				"value": 11
+			},
+			{
+				"name": "TYPE_VECTOR4",
+				"value": 12
+			},
+			{
+				"name": "TYPE_VECTOR4I",
+				"value": 13
+			},
+			{
+				"name": "TYPE_PLANE",
+				"value": 14
+			},
+			{
+				"name": "TYPE_QUATERNION",
+				"value": 15
+			},
+			{
+				"name": "TYPE_AABB",
+				"value": 16
+			},
+			{
+				"name": "TYPE_BASIS",
+				"value": 17
+			},
+			{
+				"name": "TYPE_TRANSFORM3D",
+				"value": 18
+			},
+			{
+				"name": "TYPE_PROJECTION",
+				"value": 19
+			},
+			{
+				"name": "TYPE_COLOR",
+				"value": 20
+			},
+			{
+				"name": "TYPE_STRING_NAME",
+				"value": 21
+			},
+			{
+				"name": "TYPE_NODE_PATH",
+				"value": 22
+			},
+			{
+				"name": "TYPE_RID",
+				"value": 23
+			},
+			{
+				"name": "TYPE_OBJECT",
+				"value": 24
+			},
+			{
+				"name": "TYPE_CALLABLE",
+				"value": 25
+			},
+			{
+				"name": "TYPE_SIGNAL",
+				"value": 26
+			},
+			{
+				"name": "TYPE_DICTIONARY",
+				"value": 27
+			},
+			{
+				"name": "TYPE_ARRAY",
+				"value": 28
+			},
+			{
+				"name": "TYPE_PACKED_BYTE_ARRAY",
+				"value": 29
+			},
+			{
+				"name": "TYPE_PACKED_INT32_ARRAY",
+				"value": 30
+			},
+			{
+				"name": "TYPE_PACKED_INT64_ARRAY",
+				"value": 31
+			},
+			{
+				"name": "TYPE_PACKED_FLOAT32_ARRAY",
+				"value": 32
+			},
+			{
+				"name": "TYPE_PACKED_FLOAT64_ARRAY",
+				"value": 33
+			},
+			{
+				"name": "TYPE_PACKED_STRING_ARRAY",
+				"value": 34
+			},
+			{
+				"name": "TYPE_PACKED_VECTOR2_ARRAY",
+				"value": 35
+			},
+			{
+				"name": "TYPE_PACKED_VECTOR3_ARRAY",
+				"value": 36
+			},
+			{
+				"name": "TYPE_PACKED_COLOR_ARRAY",
+				"value": 37
+			},
+			{
+				"name": "TYPE_PACKED_VECTOR4_ARRAY",
+				"value": 38
+			},
+			{
+				"name": "TYPE_MAX",
+				"value": 39
+			}
+		]
+	},
+	{
+		"name": "Variant.Operator",
+		"is_bitfield": false,
+		"values": [
+			{
+				"name": "OP_EQUAL",
+				"value": 0
+			},
+			{
+				"name": "OP_NOT_EQUAL",
+				"value": 1
+			},
+			{
+				"name": "OP_LESS",
+				"value": 2
+			},
+			{
+				"name": "OP_LESS_EQUAL",
+				"value": 3
+			},
+			{
+				"name": "OP_GREATER",
+				"value": 4
+			},
+			{
+				"name": "OP_GREATER_EQUAL",
+				"value": 5
+			},
+			{
+				"name": "OP_ADD",
+				"value": 6
+			},
+			{
+				"name": "OP_SUBTRACT",
+				"value": 7
+			},
+			{
+				"name": "OP_MULTIPLY",
+				"value": 8
+			},
+			{
+				"name": "OP_DIVIDE",
+				"value": 9
+			},
+			{
+				"name": "OP_NEGATE",
+				"value": 10
+			},
+			{
+				"name": "OP_POSITIVE",
+				"value": 11
+			},
+			{
+				"name": "OP_MODULE",
+				"value": 12
+			},
+			{
+				"name": "OP_POWER",
+				"value": 13
+			},
+			{
+				"name": "OP_SHIFT_LEFT",
+				"value": 14
+			},
+			{
+				"name": "OP_SHIFT_RIGHT",
+				"value": 15
+			},
+			{
+				"name": "OP_BIT_AND",
+				"value": 16
+			},
+			{
+				"name": "OP_BIT_OR",
+				"value": 17
+			},
+			{
+				"name": "OP_BIT_XOR",
+				"value": 18
+			},
+			{
+				"name": "OP_BIT_NEGATE",
+				"value": 19
+			},
+			{
+				"name": "OP_AND",
+				"value": 20
+			},
+			{
+				"name": "OP_OR",
+				"value": 21
+			},
+			{
+				"name": "OP_XOR",
+				"value": 22
+			},
+			{
+				"name": "OP_NOT",
+				"value": 23
+			},
+			{
+				"name": "OP_IN",
+				"value": 24
+			},
+			{
+				"name": "OP_MAX",
+				"value": 25
+			}
+		]
+	}
+]

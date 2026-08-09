@@ -16,5 +16,9 @@ nupkg/
 AppBundle/
 Properties/
 
+BenchmarkDotNet.Artifacts/
+
+node_modules/
+
 *.blend
 *.blend1

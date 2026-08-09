@@ -47,7 +47,7 @@ var sample2 = nodes
 	;
 
 var sample = $"""
-			#:sdk Godot.NET.Sdk@4.6.2
+			#:sdk Godot.NET.Sdk@4.7.1
 			#:project ../../shared
 			using Godot;
 			using gdt.shared;

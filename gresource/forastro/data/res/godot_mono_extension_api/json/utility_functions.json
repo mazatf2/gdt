@@ -1,0 +1,1781 @@
+[
+	{
+		"name": "sin",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 2140049587,
+		"arguments": [
+			{
+				"name": "angle_rad",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "cos",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 2140049587,
+		"arguments": [
+			{
+				"name": "angle_rad",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "tan",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 2140049587,
+		"arguments": [
+			{
+				"name": "angle_rad",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "sinh",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 2140049587,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "cosh",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 2140049587,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "tanh",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 2140049587,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "asin",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 2140049587,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "acos",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 2140049587,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "atan",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 2140049587,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "atan2",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 92296394,
+		"arguments": [
+			{
+				"name": "y",
+				"type": "float"
+			},
+			{
+				"name": "x",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "asinh",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 2140049587,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "acosh",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 2140049587,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "atanh",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 2140049587,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "sqrt",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 2140049587,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "fmod",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 92296394,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "float"
+			},
+			{
+				"name": "y",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "fposmod",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 92296394,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "float"
+			},
+			{
+				"name": "y",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "posmod",
+		"return_type": "int",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 3133453818,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "int"
+			},
+			{
+				"name": "y",
+				"type": "int"
+			}
+		]
+	},
+	{
+		"name": "floor",
+		"return_type": "Variant",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 4776452,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "Variant"
+			}
+		]
+	},
+	{
+		"name": "floorf",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 2140049587,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "floori",
+		"return_type": "int",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 2780425386,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "ceil",
+		"return_type": "Variant",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 4776452,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "Variant"
+			}
+		]
+	},
+	{
+		"name": "ceilf",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 2140049587,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "ceili",
+		"return_type": "int",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 2780425386,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "round",
+		"return_type": "Variant",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 4776452,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "Variant"
+			}
+		]
+	},
+	{
+		"name": "roundf",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 2140049587,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "roundi",
+		"return_type": "int",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 2780425386,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "abs",
+		"return_type": "Variant",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 4776452,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "Variant"
+			}
+		]
+	},
+	{
+		"name": "absf",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 2140049587,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "absi",
+		"return_type": "int",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 2157319888,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "int"
+			}
+		]
+	},
+	{
+		"name": "sign",
+		"return_type": "Variant",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 4776452,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "Variant"
+			}
+		]
+	},
+	{
+		"name": "signf",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 2140049587,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "signi",
+		"return_type": "int",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 2157319888,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "int"
+			}
+		]
+	},
+	{
+		"name": "snapped",
+		"return_type": "Variant",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 459914704,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "Variant"
+			},
+			{
+				"name": "step",
+				"type": "Variant"
+			}
+		]
+	},
+	{
+		"name": "snappedf",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 92296394,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "float"
+			},
+			{
+				"name": "step",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "snappedi",
+		"return_type": "int",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 3570758393,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "float"
+			},
+			{
+				"name": "step",
+				"type": "int"
+			}
+		]
+	},
+	{
+		"name": "pow",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 92296394,
+		"arguments": [
+			{
+				"name": "base",
+				"type": "float"
+			},
+			{
+				"name": "exp",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "log",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 2140049587,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "exp",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 2140049587,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "is_nan",
+		"return_type": "bool",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 3569215213,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "is_inf",
+		"return_type": "bool",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 3569215213,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "is_equal_approx",
+		"return_type": "bool",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 1400789633,
+		"arguments": [
+			{
+				"name": "a",
+				"type": "float"
+			},
+			{
+				"name": "b",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "is_zero_approx",
+		"return_type": "bool",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 3569215213,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "is_finite",
+		"return_type": "bool",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 3569215213,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "ease",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 92296394,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "float"
+			},
+			{
+				"name": "curve",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "step_decimals",
+		"return_type": "int",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 2780425386,
+		"arguments": [
+			{
+				"name": "x",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "lerp",
+		"return_type": "Variant",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 3389874542,
+		"arguments": [
+			{
+				"name": "from",
+				"type": "Variant"
+			},
+			{
+				"name": "to",
+				"type": "Variant"
+			},
+			{
+				"name": "weight",
+				"type": "Variant"
+			}
+		]
+	},
+	{
+		"name": "lerpf",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 998901048,
+		"arguments": [
+			{
+				"name": "from",
+				"type": "float"
+			},
+			{
+				"name": "to",
+				"type": "float"
+			},
+			{
+				"name": "weight",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "cubic_interpolate",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 1090965791,
+		"arguments": [
+			{
+				"name": "from",
+				"type": "float"
+			},
+			{
+				"name": "to",
+				"type": "float"
+			},
+			{
+				"name": "pre",
+				"type": "float"
+			},
+			{
+				"name": "post",
+				"type": "float"
+			},
+			{
+				"name": "weight",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "cubic_interpolate_angle",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 1090965791,
+		"arguments": [
+			{
+				"name": "from",
+				"type": "float"
+			},
+			{
+				"name": "to",
+				"type": "float"
+			},
+			{
+				"name": "pre",
+				"type": "float"
+			},
+			{
+				"name": "post",
+				"type": "float"
+			},
+			{
+				"name": "weight",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "cubic_interpolate_in_time",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 388121036,
+		"arguments": [
+			{
+				"name": "from",
+				"type": "float"
+			},
+			{
+				"name": "to",
+				"type": "float"
+			},
+			{
+				"name": "pre",
+				"type": "float"
+			},
+			{
+				"name": "post",
+				"type": "float"
+			},
+			{
+				"name": "weight",
+				"type": "float"
+			},
+			{
+				"name": "to_t",
+				"type": "float"
+			},
+			{
+				"name": "pre_t",
+				"type": "float"
+			},
+			{
+				"name": "post_t",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "cubic_interpolate_angle_in_time",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 388121036,
+		"arguments": [
+			{
+				"name": "from",
+				"type": "float"
+			},
+			{
+				"name": "to",
+				"type": "float"
+			},
+			{
+				"name": "pre",
+				"type": "float"
+			},
+			{
+				"name": "post",
+				"type": "float"
+			},
+			{
+				"name": "weight",
+				"type": "float"
+			},
+			{
+				"name": "to_t",
+				"type": "float"
+			},
+			{
+				"name": "pre_t",
+				"type": "float"
+			},
+			{
+				"name": "post_t",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "bezier_interpolate",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 1090965791,
+		"arguments": [
+			{
+				"name": "start",
+				"type": "float"
+			},
+			{
+				"name": "control_1",
+				"type": "float"
+			},
+			{
+				"name": "control_2",
+				"type": "float"
+			},
+			{
+				"name": "end",
+				"type": "float"
+			},
+			{
+				"name": "t",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "bezier_derivative",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 1090965791,
+		"arguments": [
+			{
+				"name": "start",
+				"type": "float"
+			},
+			{
+				"name": "control_1",
+				"type": "float"
+			},
+			{
+				"name": "control_2",
+				"type": "float"
+			},
+			{
+				"name": "end",
+				"type": "float"
+			},
+			{
+				"name": "t",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "angle_difference",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 92296394,
+		"arguments": [
+			{
+				"name": "from",
+				"type": "float"
+			},
+			{
+				"name": "to",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "lerp_angle",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 998901048,
+		"arguments": [
+			{
+				"name": "from",
+				"type": "float"
+			},
+			{
+				"name": "to",
+				"type": "float"
+			},
+			{
+				"name": "weight",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "inverse_lerp",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 998901048,
+		"arguments": [
+			{
+				"name": "from",
+				"type": "float"
+			},
+			{
+				"name": "to",
+				"type": "float"
+			},
+			{
+				"name": "weight",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "remap",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 1090965791,
+		"arguments": [
+			{
+				"name": "value",
+				"type": "float"
+			},
+			{
+				"name": "istart",
+				"type": "float"
+			},
+			{
+				"name": "istop",
+				"type": "float"
+			},
+			{
+				"name": "ostart",
+				"type": "float"
+			},
+			{
+				"name": "ostop",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "smoothstep",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 998901048,
+		"arguments": [
+			{
+				"name": "from",
+				"type": "float"
+			},
+			{
+				"name": "to",
+				"type": "float"
+			},
+			{
+				"name": "x",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "move_toward",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 998901048,
+		"arguments": [
+			{
+				"name": "from",
+				"type": "float"
+			},
+			{
+				"name": "to",
+				"type": "float"
+			},
+			{
+				"name": "delta",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "rotate_toward",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 998901048,
+		"arguments": [
+			{
+				"name": "from",
+				"type": "float"
+			},
+			{
+				"name": "to",
+				"type": "float"
+			},
+			{
+				"name": "delta",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "deg_to_rad",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 2140049587,
+		"arguments": [
+			{
+				"name": "deg",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "rad_to_deg",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 2140049587,
+		"arguments": [
+			{
+				"name": "rad",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "linear_to_db",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 2140049587,
+		"arguments": [
+			{
+				"name": "lin",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "db_to_linear",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 2140049587,
+		"arguments": [
+			{
+				"name": "db",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "wrap",
+		"return_type": "Variant",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 3389874542,
+		"arguments": [
+			{
+				"name": "value",
+				"type": "Variant"
+			},
+			{
+				"name": "min",
+				"type": "Variant"
+			},
+			{
+				"name": "max",
+				"type": "Variant"
+			}
+		]
+	},
+	{
+		"name": "wrapi",
+		"return_type": "int",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 650295447,
+		"arguments": [
+			{
+				"name": "value",
+				"type": "int"
+			},
+			{
+				"name": "min",
+				"type": "int"
+			},
+			{
+				"name": "max",
+				"type": "int"
+			}
+		]
+	},
+	{
+		"name": "wrapf",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 998901048,
+		"arguments": [
+			{
+				"name": "value",
+				"type": "float"
+			},
+			{
+				"name": "min",
+				"type": "float"
+			},
+			{
+				"name": "max",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "max",
+		"return_type": "Variant",
+		"category": "math",
+		"is_vararg": true,
+		"hash": 3896050336,
+		"arguments": [
+			{
+				"name": "arg1",
+				"type": "Variant"
+			},
+			{
+				"name": "arg2",
+				"type": "Variant"
+			}
+		]
+	},
+	{
+		"name": "maxi",
+		"return_type": "int",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 3133453818,
+		"arguments": [
+			{
+				"name": "a",
+				"type": "int"
+			},
+			{
+				"name": "b",
+				"type": "int"
+			}
+		]
+	},
+	{
+		"name": "maxf",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 92296394,
+		"arguments": [
+			{
+				"name": "a",
+				"type": "float"
+			},
+			{
+				"name": "b",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "min",
+		"return_type": "Variant",
+		"category": "math",
+		"is_vararg": true,
+		"hash": 3896050336,
+		"arguments": [
+			{
+				"name": "arg1",
+				"type": "Variant"
+			},
+			{
+				"name": "arg2",
+				"type": "Variant"
+			}
+		]
+	},
+	{
+		"name": "mini",
+		"return_type": "int",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 3133453818,
+		"arguments": [
+			{
+				"name": "a",
+				"type": "int"
+			},
+			{
+				"name": "b",
+				"type": "int"
+			}
+		]
+	},
+	{
+		"name": "minf",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 92296394,
+		"arguments": [
+			{
+				"name": "a",
+				"type": "float"
+			},
+			{
+				"name": "b",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "clamp",
+		"return_type": "Variant",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 3389874542,
+		"arguments": [
+			{
+				"name": "value",
+				"type": "Variant"
+			},
+			{
+				"name": "min",
+				"type": "Variant"
+			},
+			{
+				"name": "max",
+				"type": "Variant"
+			}
+		]
+	},
+	{
+		"name": "clampi",
+		"return_type": "int",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 650295447,
+		"arguments": [
+			{
+				"name": "value",
+				"type": "int"
+			},
+			{
+				"name": "min",
+				"type": "int"
+			},
+			{
+				"name": "max",
+				"type": "int"
+			}
+		]
+	},
+	{
+		"name": "clampf",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 998901048,
+		"arguments": [
+			{
+				"name": "value",
+				"type": "float"
+			},
+			{
+				"name": "min",
+				"type": "float"
+			},
+			{
+				"name": "max",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "nearest_po2",
+		"return_type": "int",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 2157319888,
+		"arguments": [
+			{
+				"name": "value",
+				"type": "int"
+			}
+		]
+	},
+	{
+		"name": "pingpong",
+		"return_type": "float",
+		"category": "math",
+		"is_vararg": false,
+		"hash": 92296394,
+		"arguments": [
+			{
+				"name": "value",
+				"type": "float"
+			},
+			{
+				"name": "length",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "randomize",
+		"category": "random",
+		"is_vararg": false,
+		"hash": 1691721052
+	},
+	{
+		"name": "randi",
+		"return_type": "int",
+		"category": "random",
+		"is_vararg": false,
+		"hash": 701202648
+	},
+	{
+		"name": "randf",
+		"return_type": "float",
+		"category": "random",
+		"is_vararg": false,
+		"hash": 2086227845
+	},
+	{
+		"name": "randi_range",
+		"return_type": "int",
+		"category": "random",
+		"is_vararg": false,
+		"hash": 3133453818,
+		"arguments": [
+			{
+				"name": "from",
+				"type": "int"
+			},
+			{
+				"name": "to",
+				"type": "int"
+			}
+		]
+	},
+	{
+		"name": "randf_range",
+		"return_type": "float",
+		"category": "random",
+		"is_vararg": false,
+		"hash": 92296394,
+		"arguments": [
+			{
+				"name": "from",
+				"type": "float"
+			},
+			{
+				"name": "to",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "randfn",
+		"return_type": "float",
+		"category": "random",
+		"is_vararg": false,
+		"hash": 92296394,
+		"arguments": [
+			{
+				"name": "mean",
+				"type": "float"
+			},
+			{
+				"name": "deviation",
+				"type": "float"
+			}
+		]
+	},
+	{
+		"name": "seed",
+		"category": "random",
+		"is_vararg": false,
+		"hash": 382931173,
+		"arguments": [
+			{
+				"name": "base",
+				"type": "int"
+			}
+		]
+	},
+	{
+		"name": "rand_from_seed",
+		"return_type": "PackedInt64Array",
+		"category": "random",
+		"is_vararg": false,
+		"hash": 1391063685,
+		"arguments": [
+			{
+				"name": "seed",
+				"type": "int"
+			}
+		]
+	},
+	{
+		"name": "weakref",
+		"return_type": "Variant",
+		"category": "general",
+		"is_vararg": false,
+		"hash": 4776452,
+		"arguments": [
+			{
+				"name": "obj",
+				"type": "Variant"
+			}
+		]
+	},
+	{
+		"name": "typeof",
+		"return_type": "int",
+		"category": "general",
+		"is_vararg": false,
+		"hash": 326422594,
+		"arguments": [
+			{
+				"name": "variable",
+				"type": "Variant"
+			}
+		]
+	},
+	{
+		"name": "type_convert",
+		"return_type": "Variant",
+		"category": "general",
+		"is_vararg": false,
+		"hash": 2453062746,
+		"arguments": [
+			{
+				"name": "variant",
+				"type": "Variant"
+			},
+			{
+				"name": "type",
+				"type": "int"
+			}
+		]
+	},
+	{
+		"name": "str",
+		"return_type": "String",
+		"category": "general",
+		"is_vararg": true,
+		"hash": 32569176,
+		"arguments": [
+			{
+				"name": "arg1",
+				"type": "Variant"
+			}
+		]
+	},
+	{
+		"name": "error_string",
+		"return_type": "String",
+		"category": "general",
+		"is_vararg": false,
+		"hash": 942708242,
+		"arguments": [
+			{
+				"name": "error",
+				"type": "int"
+			}
+		]
+	},
+	{
+		"name": "type_string",
+		"return_type": "String",
+		"category": "general",
+		"is_vararg": false,
+		"hash": 942708242,
+		"arguments": [
+			{
+				"name": "type",
+				"type": "int"
+			}
+		]
+	},
+	{
+		"name": "print",
+		"category": "general",
+		"is_vararg": true,
+		"hash": 2648703342,
+		"arguments": [
+			{
+				"name": "arg1",
+				"type": "Variant"
+			}
+		]
+	},
+	{
+		"name": "print_rich",
+		"category": "general",
+		"is_vararg": true,
+		"hash": 2648703342,
+		"arguments": [
+			{
+				"name": "arg1",
+				"type": "Variant"
+			}
+		]
+	},
+	{
+		"name": "printerr",
+		"category": "general",
+		"is_vararg": true,
+		"hash": 2648703342,
+		"arguments": [
+			{
+				"name": "arg1",
+				"type": "Variant"
+			}
+		]
+	},
+	{
+		"name": "printt",
+		"category": "general",
+		"is_vararg": true,
+		"hash": 2648703342,
+		"arguments": [
+			{
+				"name": "arg1",
+				"type": "Variant"
+			}
+		]
+	},
+	{
+		"name": "prints",
+		"category": "general",
+		"is_vararg": true,
+		"hash": 2648703342,
+		"arguments": [
+			{
+				"name": "arg1",
+				"type": "Variant"
+			}
+		]
+	},
+	{
+		"name": "printraw",
+		"category": "general",
+		"is_vararg": true,
+		"hash": 2648703342,
+		"arguments": [
+			{
+				"name": "arg1",
+				"type": "Variant"
+			}
+		]
+	},
+	{
+		"name": "print_verbose",
+		"category": "general",
+		"is_vararg": true,
+		"hash": 2648703342,
+		"arguments": [
+			{
+				"name": "arg1",
+				"type": "Variant"
+			}
+		]
+	},
+	{
+		"name": "push_error",
+		"category": "general",
+		"is_vararg": true,
+		"hash": 2648703342,
+		"arguments": [
+			{
+				"name": "arg1",
+				"type": "Variant"
+			}
+		]
+	},
+	{
+		"name": "push_warning",
+		"category": "general",
+		"is_vararg": true,
+		"hash": 2648703342,
+		"arguments": [
+			{
+				"name": "arg1",
+				"type": "Variant"
+			}
+		]
+	},
+	{
+		"name": "var_to_str",
+		"return_type": "String",
+		"category": "general",
+		"is_vararg": false,
+		"hash": 866625479,
+		"arguments": [
+			{
+				"name": "variable",
+				"type": "Variant"
+			}
+		]
+	},
+	{
+		"name": "str_to_var",
+		"return_type": "Variant",
+		"category": "general",
+		"is_vararg": false,
+		"hash": 1891498491,
+		"arguments": [
+			{
+				"name": "string",
+				"type": "String"
+			}
+		]
+	},
+	{
+		"name": "var_to_bytes",
+		"return_type": "PackedByteArray",
+		"category": "general",
+		"is_vararg": false,
+		"hash": 2947269930,
+		"arguments": [
+			{
+				"name": "variable",
+				"type": "Variant"
+			}
+		]
+	},
+	{
+		"name": "bytes_to_var",
+		"return_type": "Variant",
+		"category": "general",
+		"is_vararg": false,
+		"hash": 4249819452,
+		"arguments": [
+			{
+				"name": "bytes",
+				"type": "PackedByteArray"
+			}
+		]
+	},
+	{
+		"name": "var_to_bytes_with_objects",
+		"return_type": "PackedByteArray",
+		"category": "general",
+		"is_vararg": false,
+		"hash": 2947269930,
+		"arguments": [
+			{
+				"name": "variable",
+				"type": "Variant"
+			}
+		]
+	},
+	{
+		"name": "bytes_to_var_with_objects",
+		"return_type": "Variant",
+		"category": "general",
+		"is_vararg": false,
+		"hash": 4249819452,
+		"arguments": [
+			{
+				"name": "bytes",
+				"type": "PackedByteArray"
+			}
+		]
+	},
+	{
+		"name": "hash",
+		"return_type": "int",
+		"category": "general",
+		"is_vararg": false,
+		"hash": 326422594,
+		"arguments": [
+			{
+				"name": "variable",
+				"type": "Variant"
+			}
+		]
+	},
+	{
+		"name": "instance_from_id",
+		"return_type": "Object",
+		"category": "general",
+		"is_vararg": false,
+		"hash": 1156694636,
+		"arguments": [
+			{
+				"name": "instance_id",
+				"type": "int"
+			}
+		]
+	},
+	{
+		"name": "is_instance_id_valid",
+		"return_type": "bool",
+		"category": "general",
+		"is_vararg": false,
+		"hash": 2232439758,
+		"arguments": [
+			{
+				"name": "id",
+				"type": "int"
+			}
+		]
+	},
+	{
+		"name": "is_instance_valid",
+		"return_type": "bool",
+		"category": "general",
+		"is_vararg": false,
+		"hash": 996128841,
+		"arguments": [
+			{
+				"name": "instance",
+				"type": "Variant"
+			}
+		]
+	},
+	{
+		"name": "rid_allocate_id",
+		"return_type": "int",
+		"category": "general",
+		"is_vararg": false,
+		"hash": 701202648
+	},
+	{
+		"name": "rid_from_int64",
+		"return_type": "RID",
+		"category": "general",
+		"is_vararg": false,
+		"hash": 3426892196,
+		"arguments": [
+			{
+				"name": "base",
+				"type": "int"
+			}
+		]
+	},
+	{
+		"name": "is_same",
+		"return_type": "bool",
+		"category": "general",
+		"is_vararg": false,
+		"hash": 1409423524,
+		"arguments": [
+			{
+				"name": "a",
+				"type": "Variant"
+			},
+			{
+				"name": "b",
+				"type": "Variant"
+			}
+		]
+	}
+]

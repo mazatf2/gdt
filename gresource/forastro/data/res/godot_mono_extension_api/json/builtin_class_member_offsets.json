@@ -1,0 +1,1262 @@
+[
+	{
+		"build_configuration": "float_32",
+		"classes": [
+			{
+				"name": "Vector2",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "float"
+					},
+					{
+						"member": "y",
+						"offset": 4,
+						"meta": "float"
+					}
+				]
+			},
+			{
+				"name": "Vector2i",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "int32"
+					},
+					{
+						"member": "y",
+						"offset": 4,
+						"meta": "int32"
+					}
+				]
+			},
+			{
+				"name": "Rect2",
+				"members": [
+					{
+						"member": "position",
+						"offset": 0,
+						"meta": "Vector2"
+					},
+					{
+						"member": "size",
+						"offset": 8,
+						"meta": "Vector2"
+					}
+				]
+			},
+			{
+				"name": "Rect2i",
+				"members": [
+					{
+						"member": "position",
+						"offset": 0,
+						"meta": "Vector2i"
+					},
+					{
+						"member": "size",
+						"offset": 8,
+						"meta": "Vector2i"
+					}
+				]
+			},
+			{
+				"name": "Vector3",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "float"
+					},
+					{
+						"member": "y",
+						"offset": 4,
+						"meta": "float"
+					},
+					{
+						"member": "z",
+						"offset": 8,
+						"meta": "float"
+					}
+				]
+			},
+			{
+				"name": "Vector3i",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "int32"
+					},
+					{
+						"member": "y",
+						"offset": 4,
+						"meta": "int32"
+					},
+					{
+						"member": "z",
+						"offset": 8,
+						"meta": "int32"
+					}
+				]
+			},
+			{
+				"name": "Transform2D",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "Vector2"
+					},
+					{
+						"member": "y",
+						"offset": 8,
+						"meta": "Vector2"
+					},
+					{
+						"member": "origin",
+						"offset": 16,
+						"meta": "Vector2"
+					}
+				]
+			},
+			{
+				"name": "Vector4",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "float"
+					},
+					{
+						"member": "y",
+						"offset": 4,
+						"meta": "float"
+					},
+					{
+						"member": "z",
+						"offset": 8,
+						"meta": "float"
+					},
+					{
+						"member": "w",
+						"offset": 12,
+						"meta": "float"
+					}
+				]
+			},
+			{
+				"name": "Vector4i",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "int32"
+					},
+					{
+						"member": "y",
+						"offset": 4,
+						"meta": "int32"
+					},
+					{
+						"member": "z",
+						"offset": 8,
+						"meta": "int32"
+					},
+					{
+						"member": "w",
+						"offset": 12,
+						"meta": "int32"
+					}
+				]
+			},
+			{
+				"name": "Plane",
+				"members": [
+					{
+						"member": "normal",
+						"offset": 0,
+						"meta": "Vector3"
+					},
+					{
+						"member": "d",
+						"offset": 12,
+						"meta": "float"
+					}
+				]
+			},
+			{
+				"name": "Quaternion",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "float"
+					},
+					{
+						"member": "y",
+						"offset": 4,
+						"meta": "float"
+					},
+					{
+						"member": "z",
+						"offset": 8,
+						"meta": "float"
+					},
+					{
+						"member": "w",
+						"offset": 12,
+						"meta": "float"
+					}
+				]
+			},
+			{
+				"name": "AABB",
+				"members": [
+					{
+						"member": "position",
+						"offset": 0,
+						"meta": "Vector3"
+					},
+					{
+						"member": "size",
+						"offset": 12,
+						"meta": "Vector3"
+					}
+				]
+			},
+			{
+				"name": "Basis",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "Vector3"
+					},
+					{
+						"member": "y",
+						"offset": 12,
+						"meta": "Vector3"
+					},
+					{
+						"member": "z",
+						"offset": 24,
+						"meta": "Vector3"
+					}
+				]
+			},
+			{
+				"name": "Transform3D",
+				"members": [
+					{
+						"member": "basis",
+						"offset": 0,
+						"meta": "Basis"
+					},
+					{
+						"member": "origin",
+						"offset": 36,
+						"meta": "Vector3"
+					}
+				]
+			},
+			{
+				"name": "Projection",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "Vector4"
+					},
+					{
+						"member": "y",
+						"offset": 16,
+						"meta": "Vector4"
+					},
+					{
+						"member": "z",
+						"offset": 32,
+						"meta": "Vector4"
+					},
+					{
+						"member": "w",
+						"offset": 48,
+						"meta": "Vector4"
+					}
+				]
+			},
+			{
+				"name": "Color",
+				"members": [
+					{
+						"member": "r",
+						"offset": 0,
+						"meta": "float"
+					},
+					{
+						"member": "g",
+						"offset": 4,
+						"meta": "float"
+					},
+					{
+						"member": "b",
+						"offset": 8,
+						"meta": "float"
+					},
+					{
+						"member": "a",
+						"offset": 12,
+						"meta": "float"
+					}
+				]
+			}
+		]
+	},
+	{
+		"build_configuration": "float_64",
+		"classes": [
+			{
+				"name": "Vector2",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "float"
+					},
+					{
+						"member": "y",
+						"offset": 4,
+						"meta": "float"
+					}
+				]
+			},
+			{
+				"name": "Vector2i",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "int32"
+					},
+					{
+						"member": "y",
+						"offset": 4,
+						"meta": "int32"
+					}
+				]
+			},
+			{
+				"name": "Rect2",
+				"members": [
+					{
+						"member": "position",
+						"offset": 0,
+						"meta": "Vector2"
+					},
+					{
+						"member": "size",
+						"offset": 8,
+						"meta": "Vector2"
+					}
+				]
+			},
+			{
+				"name": "Rect2i",
+				"members": [
+					{
+						"member": "position",
+						"offset": 0,
+						"meta": "Vector2i"
+					},
+					{
+						"member": "size",
+						"offset": 8,
+						"meta": "Vector2i"
+					}
+				]
+			},
+			{
+				"name": "Vector3",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "float"
+					},
+					{
+						"member": "y",
+						"offset": 4,
+						"meta": "float"
+					},
+					{
+						"member": "z",
+						"offset": 8,
+						"meta": "float"
+					}
+				]
+			},
+			{
+				"name": "Vector3i",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "int32"
+					},
+					{
+						"member": "y",
+						"offset": 4,
+						"meta": "int32"
+					},
+					{
+						"member": "z",
+						"offset": 8,
+						"meta": "int32"
+					}
+				]
+			},
+			{
+				"name": "Transform2D",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "Vector2"
+					},
+					{
+						"member": "y",
+						"offset": 8,
+						"meta": "Vector2"
+					},
+					{
+						"member": "origin",
+						"offset": 16,
+						"meta": "Vector2"
+					}
+				]
+			},
+			{
+				"name": "Vector4",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "float"
+					},
+					{
+						"member": "y",
+						"offset": 4,
+						"meta": "float"
+					},
+					{
+						"member": "z",
+						"offset": 8,
+						"meta": "float"
+					},
+					{
+						"member": "w",
+						"offset": 12,
+						"meta": "float"
+					}
+				]
+			},
+			{
+				"name": "Vector4i",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "int32"
+					},
+					{
+						"member": "y",
+						"offset": 4,
+						"meta": "int32"
+					},
+					{
+						"member": "z",
+						"offset": 8,
+						"meta": "int32"
+					},
+					{
+						"member": "w",
+						"offset": 12,
+						"meta": "int32"
+					}
+				]
+			},
+			{
+				"name": "Plane",
+				"members": [
+					{
+						"member": "normal",
+						"offset": 0,
+						"meta": "Vector3"
+					},
+					{
+						"member": "d",
+						"offset": 12,
+						"meta": "float"
+					}
+				]
+			},
+			{
+				"name": "Quaternion",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "float"
+					},
+					{
+						"member": "y",
+						"offset": 4,
+						"meta": "float"
+					},
+					{
+						"member": "z",
+						"offset": 8,
+						"meta": "float"
+					},
+					{
+						"member": "w",
+						"offset": 12,
+						"meta": "float"
+					}
+				]
+			},
+			{
+				"name": "AABB",
+				"members": [
+					{
+						"member": "position",
+						"offset": 0,
+						"meta": "Vector3"
+					},
+					{
+						"member": "size",
+						"offset": 12,
+						"meta": "Vector3"
+					}
+				]
+			},
+			{
+				"name": "Basis",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "Vector3"
+					},
+					{
+						"member": "y",
+						"offset": 12,
+						"meta": "Vector3"
+					},
+					{
+						"member": "z",
+						"offset": 24,
+						"meta": "Vector3"
+					}
+				]
+			},
+			{
+				"name": "Transform3D",
+				"members": [
+					{
+						"member": "basis",
+						"offset": 0,
+						"meta": "Basis"
+					},
+					{
+						"member": "origin",
+						"offset": 36,
+						"meta": "Vector3"
+					}
+				]
+			},
+			{
+				"name": "Projection",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "Vector4"
+					},
+					{
+						"member": "y",
+						"offset": 16,
+						"meta": "Vector4"
+					},
+					{
+						"member": "z",
+						"offset": 32,
+						"meta": "Vector4"
+					},
+					{
+						"member": "w",
+						"offset": 48,
+						"meta": "Vector4"
+					}
+				]
+			},
+			{
+				"name": "Color",
+				"members": [
+					{
+						"member": "r",
+						"offset": 0,
+						"meta": "float"
+					},
+					{
+						"member": "g",
+						"offset": 4,
+						"meta": "float"
+					},
+					{
+						"member": "b",
+						"offset": 8,
+						"meta": "float"
+					},
+					{
+						"member": "a",
+						"offset": 12,
+						"meta": "float"
+					}
+				]
+			}
+		]
+	},
+	{
+		"build_configuration": "double_32",
+		"classes": [
+			{
+				"name": "Vector2",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "double"
+					},
+					{
+						"member": "y",
+						"offset": 8,
+						"meta": "double"
+					}
+				]
+			},
+			{
+				"name": "Vector2i",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "int32"
+					},
+					{
+						"member": "y",
+						"offset": 4,
+						"meta": "int32"
+					}
+				]
+			},
+			{
+				"name": "Rect2",
+				"members": [
+					{
+						"member": "position",
+						"offset": 0,
+						"meta": "Vector2"
+					},
+					{
+						"member": "size",
+						"offset": 16,
+						"meta": "Vector2"
+					}
+				]
+			},
+			{
+				"name": "Rect2i",
+				"members": [
+					{
+						"member": "position",
+						"offset": 0,
+						"meta": "Vector2i"
+					},
+					{
+						"member": "size",
+						"offset": 8,
+						"meta": "Vector2i"
+					}
+				]
+			},
+			{
+				"name": "Vector3",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "double"
+					},
+					{
+						"member": "y",
+						"offset": 8,
+						"meta": "double"
+					},
+					{
+						"member": "z",
+						"offset": 16,
+						"meta": "double"
+					}
+				]
+			},
+			{
+				"name": "Vector3i",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "int32"
+					},
+					{
+						"member": "y",
+						"offset": 4,
+						"meta": "int32"
+					},
+					{
+						"member": "z",
+						"offset": 8,
+						"meta": "int32"
+					}
+				]
+			},
+			{
+				"name": "Transform2D",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "Vector2"
+					},
+					{
+						"member": "y",
+						"offset": 16,
+						"meta": "Vector2"
+					},
+					{
+						"member": "origin",
+						"offset": 32,
+						"meta": "Vector2"
+					}
+				]
+			},
+			{
+				"name": "Vector4",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "double"
+					},
+					{
+						"member": "y",
+						"offset": 8,
+						"meta": "double"
+					},
+					{
+						"member": "z",
+						"offset": 16,
+						"meta": "double"
+					},
+					{
+						"member": "w",
+						"offset": 24,
+						"meta": "double"
+					}
+				]
+			},
+			{
+				"name": "Vector4i",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "int32"
+					},
+					{
+						"member": "y",
+						"offset": 4,
+						"meta": "int32"
+					},
+					{
+						"member": "z",
+						"offset": 8,
+						"meta": "int32"
+					},
+					{
+						"member": "w",
+						"offset": 12,
+						"meta": "int32"
+					}
+				]
+			},
+			{
+				"name": "Plane",
+				"members": [
+					{
+						"member": "normal",
+						"offset": 0,
+						"meta": "Vector3"
+					},
+					{
+						"member": "d",
+						"offset": 24,
+						"meta": "double"
+					}
+				]
+			},
+			{
+				"name": "Quaternion",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "double"
+					},
+					{
+						"member": "y",
+						"offset": 8,
+						"meta": "double"
+					},
+					{
+						"member": "z",
+						"offset": 16,
+						"meta": "double"
+					},
+					{
+						"member": "w",
+						"offset": 24,
+						"meta": "double"
+					}
+				]
+			},
+			{
+				"name": "AABB",
+				"members": [
+					{
+						"member": "position",
+						"offset": 0,
+						"meta": "Vector3"
+					},
+					{
+						"member": "size",
+						"offset": 24,
+						"meta": "Vector3"
+					}
+				]
+			},
+			{
+				"name": "Basis",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "Vector3"
+					},
+					{
+						"member": "y",
+						"offset": 24,
+						"meta": "Vector3"
+					},
+					{
+						"member": "z",
+						"offset": 48,
+						"meta": "Vector3"
+					}
+				]
+			},
+			{
+				"name": "Transform3D",
+				"members": [
+					{
+						"member": "basis",
+						"offset": 0,
+						"meta": "Basis"
+					},
+					{
+						"member": "origin",
+						"offset": 72,
+						"meta": "Vector3"
+					}
+				]
+			},
+			{
+				"name": "Projection",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "Vector4"
+					},
+					{
+						"member": "y",
+						"offset": 32,
+						"meta": "Vector4"
+					},
+					{
+						"member": "z",
+						"offset": 64,
+						"meta": "Vector4"
+					},
+					{
+						"member": "w",
+						"offset": 96,
+						"meta": "Vector4"
+					}
+				]
+			},
+			{
+				"name": "Color",
+				"members": [
+					{
+						"member": "r",
+						"offset": 0,
+						"meta": "float"
+					},
+					{
+						"member": "g",
+						"offset": 4,
+						"meta": "float"
+					},
+					{
+						"member": "b",
+						"offset": 8,
+						"meta": "float"
+					},
+					{
+						"member": "a",
+						"offset": 12,
+						"meta": "float"
+					}
+				]
+			}
+		]
+	},
+	{
+		"build_configuration": "double_64",
+		"classes": [
+			{
+				"name": "Vector2",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "double"
+					},
+					{
+						"member": "y",
+						"offset": 8,
+						"meta": "double"
+					}
+				]
+			},
+			{
+				"name": "Vector2i",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "int32"
+					},
+					{
+						"member": "y",
+						"offset": 4,
+						"meta": "int32"
+					}
+				]
+			},
+			{
+				"name": "Rect2",
+				"members": [
+					{
+						"member": "position",
+						"offset": 0,
+						"meta": "Vector2"
+					},
+					{
+						"member": "size",
+						"offset": 16,
+						"meta": "Vector2"
+					}
+				]
+			},
+			{
+				"name": "Rect2i",
+				"members": [
+					{
+						"member": "position",
+						"offset": 0,
+						"meta": "Vector2i"
+					},
+					{
+						"member": "size",
+						"offset": 8,
+						"meta": "Vector2i"
+					}
+				]
+			},
+			{
+				"name": "Vector3",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "double"
+					},
+					{
+						"member": "y",
+						"offset": 8,
+						"meta": "double"
+					},
+					{
+						"member": "z",
+						"offset": 16,
+						"meta": "double"
+					}
+				]
+			},
+			{
+				"name": "Vector3i",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "int32"
+					},
+					{
+						"member": "y",
+						"offset": 4,
+						"meta": "int32"
+					},
+					{
+						"member": "z",
+						"offset": 8,
+						"meta": "int32"
+					}
+				]
+			},
+			{
+				"name": "Transform2D",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "Vector2"
+					},
+					{
+						"member": "y",
+						"offset": 16,
+						"meta": "Vector2"
+					},
+					{
+						"member": "origin",
+						"offset": 32,
+						"meta": "Vector2"
+					}
+				]
+			},
+			{
+				"name": "Vector4",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "double"
+					},
+					{
+						"member": "y",
+						"offset": 8,
+						"meta": "double"
+					},
+					{
+						"member": "z",
+						"offset": 16,
+						"meta": "double"
+					},
+					{
+						"member": "w",
+						"offset": 24,
+						"meta": "double"
+					}
+				]
+			},
+			{
+				"name": "Vector4i",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "int32"
+					},
+					{
+						"member": "y",
+						"offset": 4,
+						"meta": "int32"
+					},
+					{
+						"member": "z",
+						"offset": 8,
+						"meta": "int32"
+					},
+					{
+						"member": "w",
+						"offset": 12,
+						"meta": "int32"
+					}
+				]
+			},
+			{
+				"name": "Plane",
+				"members": [
+					{
+						"member": "normal",
+						"offset": 0,
+						"meta": "Vector3"
+					},
+					{
+						"member": "d",
+						"offset": 24,
+						"meta": "double"
+					}
+				]
+			},
+			{
+				"name": "Quaternion",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "double"
+					},
+					{
+						"member": "y",
+						"offset": 8,
+						"meta": "double"
+					},
+					{
+						"member": "z",
+						"offset": 16,
+						"meta": "double"
+					},
+					{
+						"member": "w",
+						"offset": 24,
+						"meta": "double"
+					}
+				]
+			},
+			{
+				"name": "AABB",
+				"members": [
+					{
+						"member": "position",
+						"offset": 0,
+						"meta": "Vector3"
+					},
+					{
+						"member": "size",
+						"offset": 24,
+						"meta": "Vector3"
+					}
+				]
+			},
+			{
+				"name": "Basis",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "Vector3"
+					},
+					{
+						"member": "y",
+						"offset": 24,
+						"meta": "Vector3"
+					},
+					{
+						"member": "z",
+						"offset": 48,
+						"meta": "Vector3"
+					}
+				]
+			},
+			{
+				"name": "Transform3D",
+				"members": [
+					{
+						"member": "basis",
+						"offset": 0,
+						"meta": "Basis"
+					},
+					{
+						"member": "origin",
+						"offset": 72,
+						"meta": "Vector3"
+					}
+				]
+			},
+			{
+				"name": "Projection",
+				"members": [
+					{
+						"member": "x",
+						"offset": 0,
+						"meta": "Vector4"
+					},
+					{
+						"member": "y",
+						"offset": 32,
+						"meta": "Vector4"
+					},
+					{
+						"member": "z",
+						"offset": 64,
+						"meta": "Vector4"
+					},
+					{
+						"member": "w",
+						"offset": 96,
+						"meta": "Vector4"
+					}
+				]
+			},
+			{
+				"name": "Color",
+				"members": [
+					{
+						"member": "r",
+						"offset": 0,
+						"meta": "float"
+					},
+					{
+						"member": "g",
+						"offset": 4,
+						"meta": "float"
+					},
+					{
+						"member": "b",
+						"offset": 8,
+						"meta": "float"
+					},
+					{
+						"member": "a",
+						"offset": 12,
+						"meta": "float"
+					}
+				]
+			}
+		]
+	}
+]
