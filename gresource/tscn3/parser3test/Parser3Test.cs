@@ -3,7 +3,7 @@ using gdt.gresource.tscn3.parser3;
 
 namespace gdt.gresource.tscn3.test;
 
-public class BasicTests {
+public class Parser3Test {
 	[Test]
 	public async Task Property_str1() {
 		var p = new Parser3("""

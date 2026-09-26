@@ -34,28 +34,28 @@ public class ChangeVersion {
 		var tags = Process.Start(tagsInfo);
 		tags.WaitForExit();
 
-		var switchBranchInfo = new ProcessStartInfo("git", "checkout tags/4.7.1-stable") {
+		var switchBranchInfo = new ProcessStartInfo("git", "checkout tags/4.7.2-stable") {
 			WorkingDirectory = godotEngineRepoDir,
 		};
 		var switchBranch = Process.Start(switchBranchInfo);
 		switchBranch.WaitForExit();
 	}
 
-	public static void Xsd2Cs() {
+	/*public static void Xsd2Cs() {
 		File.Copy(Path.Join(godotEngineRepoDir, "/doc/class.xsd"), Path.Join(reposDir, "DocClass.xsd"), overwrite: true);
 
-		/*var createConfigInfo = new ProcessStartInfo("dotnet", "linqtoxsd config -e DocClass.xsd") {
-			WorkingDirectory = repos,
+		var createConfigInfo = new ProcessStartInfo("dotnet", "linqtoxsd config -e DocClass.xsd") {
+			WorkingDirectory = reposDir,
 		};
 		var createConfig = Process.Start(createConfigInfo);
-		createConfig.WaitForExit();*/
+		createConfig.WaitForExit();
 
 		var genFromConfigInfo = new ProcessStartInfo("dotnet", "linqtoxsd gen DocClass.xsd -c ./DocClass.xsd.config") {
 			WorkingDirectory = reposDir,
 		};
 		var genFromConfig = Process.Start(genFromConfigInfo);
 		genFromConfig.WaitForExit();
-	}
+	}*/
 
 	public static void ExtensionApiTypes() {
 		var extension_api_dir = Path.Join(thisFileDir, "/godot_mono_extension_api/json");

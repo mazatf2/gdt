@@ -1,4 +1,5 @@
-﻿using System.Text;
+﻿using System.Diagnostics;
+using System.Text;
 
 namespace gdt.gresource.tscn2.parser;
 
@@ -12,6 +13,7 @@ public enum TscnValueType {
 	String,
 	Number,
 	Boolean,
+	Keyword, //true, inf, inf_neg
 	Constructor,
 	StringName,
 	Array,
@@ -51,7 +53,7 @@ public static class Misc {
 
 public class TscnEntry {
 	public required List<TscnEntry> Properties { get; set; } = [];
-	public required List<Result> _Data { get; set; } = [];
+	public required List<ResultContainer> _Data { get; set; } = [];
 	public required TscnEntryType Type { get; set; }
 	public string ResType { get; set; } = "";
 
@@ -62,19 +64,19 @@ public class TscnEntry {
 	public TscnEntry? Parent { get; set; } = null;
 	public List<TscnEntry> Children { get; set; } = [];
 
-	public void _Add(Result data) => _Data.Add(data);
+	public void _Add(ResultContainer data) => _Data.Add(data);
 
-	public Dictionary<string, Result> Data {
+	public Dictionary<string, ResultContainer> Data {
 		get {
 			if (field != null) {
 				return field;
 			}
 
-			field = new Dictionary<string, Result>();
+			field = new Dictionary<string, ResultContainer>();
 			for (int i = 0; i < _Data.Count; i += 2) {
 				var key = _Data[i];
 				var value = _Data[i + 1];
-				field.Add(key.value, value);
+				field.Add(key.value.ToString(), value);
 			}
 
 			return field;
@@ -82,13 +84,13 @@ public class TscnEntry {
 		set;
 	} = null;
 
-	public IEnumerable<(Result Key, Result Value)> GetData() {
+	public IEnumerable<(ResultContainer Key, ResultContainer Value)> GetData() {
 		for (var i = 0; i < _Data.Count; i += 2) {
 			yield return (_Data[i], _Data[i + 1]);
 		}
 	}
 
-	public IEnumerable<(Result Key, Result Value)> GetProperties() {
+	public IEnumerable<(ResultContainer Key, ResultContainer Value)> GetProperties() {
 		foreach (var tscnEntry in Properties) {
 			for (var i = 0; i < tscnEntry._Data.Count; i += 2) {
 				yield return (tscnEntry._Data[i], tscnEntry._Data[i + 1]);
@@ -97,18 +99,43 @@ public class TscnEntry {
 	}
 }
 
-public class Result {
+public ref struct Result {
 	public required TscnValueType type;
-	public required string value;
-	public required List<Result> raw;
-	public string rawValue;
+	public required ReadOnlySpan<char> value;
+	public required List<ResultContainer>? raw;
+	public required ReadOnlySpan<char> rawValue;
+
+	public ResultContainer ToResultContainer() {
+		return new ResultContainer {
+			type = type,
+			value = value.ToArray(),
+			rawValue = rawValue.ToArray(),
+			raw = raw,
+		};
+	}
+}
+
+public struct ResultContainer {
+	public required TscnValueType type;
+	public required ReadOnlyMemory<char> value;
+	public required List<ResultContainer>? raw;
+	public required ReadOnlyMemory<char> rawValue;
+
+	public Result ToResult() {
+		return new Result {
+			type = type,
+			value = value.Span,
+			rawValue = rawValue.Span,
+			raw = raw,
+		};
+	}
 }
 
 public class ParseTscn {
-	private string _text = "";
+	public ReadOnlyMemory<char> input;
 	public List<TscnEntry> _result = [];
-	private int _at;
-	private char _ch;
+	private int at = 0;
+	private char _ch2 { get => Now(); }
 	private TscnEntry? _lastHeader = null;
 	public Dictionary<string, TscnEntry> _nodes_by_path = new();
 
@@ -152,219 +179,277 @@ public class ParseTscn {
 
 	Exception Error(string msg) {
 		var str = "";
-		for (var i = 0; i < _at - 1; i++) {
+		for (var i = 0; i < at - 1; i++) {
 			str += '-';
 		}
 
 		str += '^';
 		return new Exception($"""
-							SyntaxError: {msg} at {_at} in '{_text}'
+							SyntaxError: {msg} at {at} in '{input}'
 
-							{_text}
+							{input}
 							{str}
 							""");
 	}
 
-	private char? Next(char? c = null) {
-		if (c.HasValue && _ch != c.Value) {
-			throw Error($"Expected '{c}' instead of '{_ch}'");
+	private char Now() {
+		if (at >= input.Length) {
+			Console.WriteLine($"at {at}, input.Length{input.Length}");
+			return '\0';
 		}
 
-		if (_at >= _text.Length) {
-			_ch = '\0';
-			return _ch;
+		return input.Span[at];
+	}
+
+	private void GoNext() {
+		//if (at + 1 <= input.Length-1) {
+		at++;
+		//}
+		//else {
+		//	throw Error("No more input data");
+		//}
+		//if (at > input.Length) {
+		//	throw Error("at >= input.Length");
+		//}
+	}
+
+	private void NowIs_GoNext(char c) {
+		if (Now() != c) {
+			throw Error($"Expected '{c}' instead of '{Now()}'");
 		}
 
-		_ch = _text[_at];
-		_at++;
-		return _ch;
+		GoNext();
+		//if (c.HasValue && Now() != c.Value) {
+		//	throw Error($"Expected '{c}' instead of '{Now()}'");
+		//}
+
+		//if (at >= input.Length) {
+		//_ch = '\0';
+		//return Now();
+		//}
+
+		//_ch = input.Span[at];
+		//at++;
+		//return Now();
 	}
 
 	private void SkipWhitespace() {
-		while (_ch != '\0' && _ch <= ' ') {
-			Next();
+		while (Now() != '\0' && Now() <= ' ') {
+			GoNext();
 		}
 	}
 
 	private string ReadWhitespace() {
 		var value = "";
-		while (_ch != '\0' && _ch <= ' ') {
-			value += _ch;
-			Next();
+		while (Now() != '\0' && Now() <= ' ') {
+			value += Now();
+			GoNext();
 		}
 
 		return value;
 	}
 
-	public string ReadUntil(params char[] chars) {
-		var val = "";
-		while (true) {
-			if (chars.Contains(_ch)) {
-				return val;
+	public ReadOnlySpan<char> ReadUntil(params char[] chars) {
+		var startAt = at;
+		for (; at < input.Length; at++) {
+			if (chars.Contains(Now())) {
+				return input.Span[startAt..at];
 			}
 
-			if (_ch == '\0') {
+			if (Now() == '\0') {
 				throw Error("Unexpected end");
 			}
-
-			val += _ch;
-			Next();
 		}
 
 		throw Error("Syntax error");
 	}
 
-	public char SkipUntil(params char[] chars) {
+	public void SkipUntil(params char[] chars) {
 		while (true) {
-			if (chars.Contains(_ch)) {
-				return _ch;
+			if (chars.Contains(Now())) {
+				return;
 			}
 
-			if (_ch == '\0') {
+			if (Now() == '\0') {
 				throw Error("Unexpected end");
 			}
 
-			Next();
+			GoNext();
 		}
 
 		throw Error("Syntax error");
 	}
 
 	public Result ParseString() {
-		Result res = new Result { type = TscnValueType.String, value = "\"", raw = [], rawValue = "", };
-		Next('"');
-		while (true) {
-			var str = ReadUntil('"', '\\');
-			res.value += str;
-			res.rawValue = str;
-			if (_ch == '"') {
-				res.value += '"';
-				Next('"');
+		Result res = new Result { type = TscnValueType.String, value = default, raw = null, rawValue = default, };
+		if (Now() != '"') {
+			return res;
+		}
+
+		var startAt = at;
+		GoNext();
+
+		for (; at < input.Length; at++) {
+			if (Now() == '"') {
+				GoNext();
+				res.value = input.Span[startAt..at];
+				res.rawValue = res.value[1..^1];
 				return res;
 			}
 
-			if (_ch == '\\') {
-				res.value += _ch;
-				res.rawValue += _ch;
-				Next('\\');
-				if (_ch == '"') {
-					res.value += _ch;
-					res.rawValue += _ch;
-					Next('"');
-					continue;
+			if (Now() == '\\') {
+				GoNext();
+				if (Now() == '"') {
+					GoNext();
 				}
 			}
-
-			throw Error("Syntax error");
 		}
+
+		throw Error("Syntax error");
 	}
 
-	public Result ParseConstructor() {
-		Result cons = new() { type = TscnValueType.Constructor, value = "", raw = [] };
-
-		//Color()
-		cons.value += ReadUntil('(');
-		Next('(');
-		cons.value += '(';
-
-		if (_ch == ')') {
-			cons.value += ')';
-			Next(')');
-			return cons;
-		}
-
-		while (true) {
-			if (_ch == ',') {
-				cons.value += ',';
-				Next();
-				cons.value += ReadWhitespace();
+	public Result ParseKeyword() {
+		Result res = new Result { type = TscnValueType.Keyword, value = default, raw = null, rawValue = default, };
+		var startAt = at;
+		GoNext();
+		for (; at < input.Length; at++) {
+			if (char.IsAsciiLetter(Now()) && Now() == '_') {
 				continue;
 			}
 
-			if (_ch == ')') {
-				cons.value += ')';
-				Next(')');
+			break;
+		}
+
+		res.value = input.Span[startAt..at];
+		res.rawValue = res.value;
+		return res;
+	}
+
+	public Result ParseConstructor() {
+		Result cons = new() { type = TscnValueType.Constructor, value = default, rawValue = default, raw = [] };
+		var startAt = at;
+
+		SkipUntil('('); //Color()
+		GoNext();
+		if (Now() == ')') {
+			GoNext();
+			cons.value = input.Span[startAt..at];
+			cons.rawValue = cons.value;
+			return cons;
+		}
+
+		for (; at < input.Length;) {
+			SkipWhitespace();
+			if (Now() == ',') {
+				GoNext();
+				SkipWhitespace();
+			}
+
+			if (Now() == ')') {
+				GoNext();
+				cons.value = input.Span[startAt..at];
+				cons.rawValue = cons.value;
 				return cons;
 			}
 
 			var pv = ParseValue();
-			cons.value += pv.value;
-			cons.raw.Add(pv);
-			cons.value += ReadWhitespace();
+			cons.raw.Add(pv.ToResultContainer());
 		}
+
+		throw Error("Syntax error");
 	}
 
 	public Result ParseArray() {
-		var arr = new Result() { type = TscnValueType.Array, value = "[", raw = [], };
-		Next('[');
-
-		//[]
-		//[ ]
-		arr.value += ReadWhitespace();
-
-		if (_ch == ']') {
-			arr.value += ']';
-			Next(']');
+		var arr = new Result() { type = TscnValueType.Array, value = default, rawValue = default, raw = [], };
+		if (Now() != '[') {
 			return arr;
 		}
 
-		while (true) {
-			if (_ch == ',') {
-				arr.value += ',';
-				Next();
-				arr.value += ReadWhitespace();
-				continue;
-			}
+		var startAt = at;
+		GoNext();
 
-			if (_ch == ']') {
-				arr.value += ']';
-				Next(']');
+		//[]
+		//[ ]
+		SkipWhitespace();
+
+		if (Now() == ']') {
+			GoNext();
+			arr.value = input.Span[startAt..at];
+			arr.rawValue = arr.value[1..^1];
+
+			return arr;
+		}
+
+		for (; at < input.Length; at++) {
+			SkipWhitespace();
+			if (Now() == ',') {
+				GoNext();
+				SkipWhitespace();
+			}
+			if (Now() == ']') {
+				GoNext();
+				arr.value = input.Span[startAt..at];
+				arr.rawValue = arr.value[1..^1];
 				return arr;
 			}
-
+			
 			var val = ParseValue();
-			arr.value += val.value;
-			arr.raw.Add(val);
-			arr.value += ReadWhitespace();
+			arr.raw.Add(val.ToResultContainer());
+			if (Now() == ']') {
+				GoNext();
+				arr.value = input.Span[startAt..at];
+				arr.rawValue = arr.value[1..^1];
+				return arr;
+			}
 		}
+
+		throw Error("Syntax error");
 	}
 
 	public Result ParseObj() {
-		var obj = new Result { type = TscnValueType.Obj, value = "{", raw = [], };
-		Next('{');
+		var obj = new Result { type = TscnValueType.Obj, value = default, rawValue = default, raw = [], };
+		var startAt = at;
 
-		obj.value += ReadWhitespace();
+		GoNext();
+		SkipWhitespace();
 
-		if (_ch == '}') {
-			obj.value += _ch.ToString();
-			Next('}');
+		if (Now() == '}') {
+			obj.value = input.Span[startAt..at];
+			GoNext();
 			return obj;
 		}
 
 		while (true) {
 			var left = ParseValue();
-			obj.value += left.value;
-			obj.raw.Add(left);
+			obj.raw.Add(new() {
+				type = left.type,
+				value = left.value.ToArray(),
+				rawValue = left.rawValue.ToArray(),
+				raw = left.raw,
+			});
 
-			obj.value += ReadWhitespace();
-			Next(':');
-			obj.value += ':';
-			obj.value += ReadWhitespace();
+			SkipWhitespace();
+			NowIs_GoNext(':');
+			SkipWhitespace();
 
 			var right = ParseValue();
-			obj.value += right.value;
-			obj.raw.Add(right);
+			obj.raw.Add(new() {
+				type = right.type,
+				value = right.value.ToArray(),
+				rawValue = right.rawValue.ToArray(),
+				raw = right.raw,
+			});
 
-			obj.value += ReadWhitespace();
-			if (_ch == ',') {
-				obj.value += ',';
-				Next(',');
-				obj.value += ReadWhitespace();
+			SkipWhitespace();
+			if (Now() == ',') {
+				NowIs_GoNext(',');
+				SkipWhitespace();
 			}
 
-			if (_ch == '}') {
-				obj.value += '}';
-				Next('}');
+			if (Now() == '}') {
+				NowIs_GoNext('}');
+				obj.value = input.Span[startAt..at];
+				obj.rawValue = obj.value;
 				return obj;
 			}
 		}
@@ -372,12 +457,12 @@ public class ParseTscn {
 
 	public TscnEntry ParseHeader() {
 		var header = AddHeader();
-		Next('[');
+		NowIs_GoNext('[');
 		var headerName = ReadUntil(']', ' ');
-		header.ResType = headerName;
+		header.ResType = headerName.ToString();
 
-		if (_ch == ']') {
-			Next();
+		if (Now() == ']') {
+			GoNext();
 			return header;
 		}
 
@@ -385,27 +470,27 @@ public class ParseTscn {
 			SkipWhitespace();
 			var key = ReadUntil(' ', '=', ']');
 
-			if (_ch == ']') {
-				Next(']');
+			if (Now() == ']') {
+				NowIs_GoNext(']');
 				return header;
 			}
 
-			header._Add(new Result() { type = TscnValueType.HeaderKey, value = key, raw = [] });
+			header._Add(new ResultContainer { type = TscnValueType.HeaderKey, value = key.ToArray(), rawValue = default, raw = [] });
 
 			SkipWhitespace();
-			Next('=');
+			NowIs_GoNext('=');
 			SkipWhitespace();
 
-			if (_ch == '"') {
-				header._Add(ParseString());
+			if (Now() == '"') {
+				header._Add(ParseString().ToResultContainer());
 				continue;
 			}
 
 			var value = ReadUntil(']', ' ');
-			header._Add(new Result() { type = TscnValueType.HeaderKey, value = value, raw = [] });
+			header._Add(new ResultContainer() { type = TscnValueType.HeaderKey, value = value.ToArray(), rawValue = default, raw = [] });
 
-			if (_ch == ' ') {
-				Next(' ');
+			if (Now() == ' ') {
+				NowIs_GoNext(' ');
 			}
 
 			continue;
@@ -413,89 +498,95 @@ public class ParseTscn {
 	}
 
 	public Result ParseNumber() {
-		Result num = new() { type = TscnValueType.Number, value = "", raw = [] };
-
-		if (_ch == '-') {
-			num.value += _ch.ToString();
-			Next('-');
+		Result num = new() { type = TscnValueType.Number, value = default, raw = null, rawValue = default };
+		var startAt = at;
+		if (Now() == '-') {
+			GoNext();
 		}
 
-		if (_ch >= '0' && _ch <= '9') {
-			num.value += _ch.ToString();
-			Next();
-			while (_ch >= '0' && _ch <= '9') {
-				num.value += _ch.ToString();
-				Next();
+		if (Now() >= '0' && Now() <= '9') {
+			GoNext();
+			while (Now() >= '0' && Now() <= '9') {
+				GoNext();
 			}
 		}
 
-		if (_ch == '.') {
-			num.value += '.';
-			Next();
-			while (_ch >= '0' && _ch <= '9') {
-				num.value += _ch.ToString();
-				Next();
+		if (Now() == '.') {
+			GoNext();
+			while (Now() >= '0' && Now() <= '9') {
+				GoNext();
 			}
 		}
 
-		if (_ch == 'e' || _ch == 'E') {
-			num.value += _ch.ToString();
-			Next();
-			if (_ch == '-' || _ch == '+') {
-				num.value += _ch.ToString();
-				Next();
+		if (Now() == 'e' || Now() == 'E') {
+			GoNext();
+			if (Now() == '-' || Now() == '+') {
+				GoNext();
 			}
 
-			while (_ch >= '0' && _ch <= '9') {
-				num.value += _ch.ToString();
-				Next();
+			while (Now() >= '0' && Now() <= '9') {
+				GoNext();
 			}
 		}
 
+		for (; at < input.Length; at++) {
+			if (char.IsDigit(Now())) {
+				continue;
+			}
+
+			break;
+		}
+
+		num.value = input.Span[startAt..at];
+		num.rawValue = num.value;
 		return num;
 	}
 
 	public Result ParseValue() {
-		if (_ch == '"') {
+		var startAt = at;
+		if (Now() == '"') {
 			var valueStr = ParseString();
 			return valueStr;
 		}
 
-		if (_ch == '&') {
-			Next('&');
+		if (Now() == '&') {
+			GoNext();
 			var valueStr = ParseString();
 			valueStr.type = TscnValueType.StringName;
-			valueStr.value = '&' + valueStr.value;
+			valueStr.value = input.Span[startAt..at];
+			valueStr.rawValue = valueStr.value[2..^1];
 			return valueStr;
 		}
 
-		if (_ch == '[') {
+		if (Now() == '[') {
 			return ParseArray();
 		}
 
-		if (_ch == '{') {
+		if (Now() == '{') {
 			return ParseObj();
 		}
 
-		if (_ch == '-') {
+		if (Now() == '-') {
 			return ParseNumber();
 		}
 
-		if (_ch >= '0' && _ch <= '9') {
+		if (Now() >= '0' && Now() <= '9') {
 			return ParseNumber();
 		}
 
-		var value = ReadUntil('\n', '\0', ':', '(');
-		if (_ch == '(') {
+		SkipUntil('\n', '\0', ':', '(');
+		if (Now() == '(') {
 			var cons = ParseConstructor();
-			cons.value = value + cons.value;
+			cons.value = input.Span[startAt..at];
+			cons.rawValue = cons.value;
 			return cons;
 		}
 
 		return new Result {
 			type = TscnValueType.NotParsed,
-			value = value,
-			raw = [],
+			value = input.Span[startAt..at],
+			rawValue = input.Span[startAt..at],
+			raw = null,
 		};
 	}
 
@@ -503,17 +594,17 @@ public class ParseTscn {
 		var prop = AddProp();
 
 		var propKey = ReadUntil('=', ' ');
-		prop._Add(new Result { type = TscnValueType.PropertyKey, value = propKey, raw = [] });
+		prop._Add(new ResultContainer { type = TscnValueType.PropertyKey, value = propKey.ToArray(), rawValue = default, raw = [] });
 
 		SkipWhitespace();
-		Next('=');
+		NowIs_GoNext('=');
 		SkipWhitespace();
 
 		var value = ParseValue();
-		prop._Add(value);
+		prop._Add(value.ToResultContainer());
 
-		if (_ch == '\n') {
-			Next('\n');
+		if (Now() == '\n') {
+			GoNext();
 			return prop;
 		}
 
@@ -521,29 +612,27 @@ public class ParseTscn {
 	}
 
 	public List<TscnEntry> Parse(string source) {
-		_text = source;
+		input = source.AsMemory();
 		_result = [];
-		_at = 0;
-		_ch = ' ';
 
 		SkipWhitespace();
 
 		while (true) {
-			if (_ch == '\0') {
+			if (Now() == '\0') {
 				break;
 			}
 
-			if (_ch == '[') {
+			if (Now() == '[') {
 				var line = ParseHeader();
 				if (line.ResType == "node") {
 					line.Data.TryGetValue("parent", out var parent);
 					line.Data.TryGetValue("name", out var name);
 
-					if (parent == null) {
+					/*if (parent == null) {
 						line.IsRoot = true;
 						line.Path = ".";
 					}
-					else if (parent.rawValue == ".") {
+					else if (parent.rawValue.ToString() == ".") {
 						line.Path = name?.rawValue;
 					}
 					else {
@@ -562,14 +651,14 @@ public class ParseTscn {
 						_nodes_by_path[line.Path] = line;
 						line.Parent = _nodes_by_path[parent.rawValue];
 						line.Parent.Children.Add(line);
-					}
+					}*/
 				}
 
 				SkipWhitespace();
 				continue;
 			}
 
-			if (_ch == '\n') {
+			if (Now() == '\n') {
 				SkipWhitespace();
 				AddEmpty();
 				continue;
@@ -582,7 +671,7 @@ public class ParseTscn {
 			}
 		}
 
-		if (_ch != '\0') {
+		if (Now() != '\0') {
 			throw Error("Not parsed");
 		}
 

@@ -1,33 +1,35 @@
 <Solution>
 	<Folder Name="/projects/">
-		<Project Path="projects/td/td.csproj"/>
-		<Project Path="projects/router/router.csproj"/>
-		<Project Path="projects/wip/wip.csproj"/>
+		<Project Path="projects/td/td.csproj" />
+		<Project Path="projects/router/router.csproj" />
+		<Project Path="projects/wip/wip.csproj" />
 	</Folder>
 	<Folder Name="/tools/">
-		<File Path="tools/tscn_cs_subscript_fix/tscn_cs_subscript_fix.cs"/>
-		<File Path="tools/stateclass2json/stateclass2json.cs"/>
-		<File Path="tools/tscn2cs/tscn2cs.cs"/>
-		<File Path="tools/tscn2cs/_sample.cs"/>
+		<File Path="tools/tscn_cs_subscript_fix/tscn_cs_subscript_fix.cs" />
+		<File Path="tools/stateclass2json/stateclass2json.cs" />
+		<File Path="tools/tscn2cs/tscn2cs.cs" />
+		<File Path="tools/tscn2cs/_sample.cs" />
 	</Folder>
 	<Folder Name="/shared/">
-		<Project Path="shared/gdt.shared.csproj"/>
+		<Project Path="shared/gdt.shared.csproj" />
 	</Folder>
-	<Folder Name="/gresource/"/>
+	<Folder Name="/gresource/gresourceparser/">
+		<Project Path="gresource/gresourceparser/parser/parser.csproj" />
+	</Folder>
 	<Folder Name="/gresource/tscn2/">
-		<Project Path="gresource/tscn2/parser/parser.csproj"/>
-		<Project Path="gresource/tscn2/test/test.csproj"/>
-		<Project Path="gresource/tscn2/test_godotproject/test_godotproject.csproj"/>
+		<Project Path="gresource/tscn2/parser/parser.csproj" />
+		<Project Path="gresource/tscn2/test/test.csproj" />
+		<Project Path="gresource/tscn2/test_godotproject/test_godotproject.csproj" />
 	</Folder>
 	<Folder Name="/gresource/tscn3/">
-		<Project Path="gresource/tscn3/benchmark/benchmark.csproj"/>
-		<Project Path="gresource/tscn3/parser3/parser3.csproj"/>
-		<Project Path="gresource/tscn3/test/test.csproj"/>
+		<Project Path="gresource/tscn3/benchmark/benchmark.csproj" />
+		<Project Path="gresource/tscn3/parser3/parser3.csproj" />
+		<Project Path="gresource/tscn3/parser3test/parser3test.csproj" />
 	</Folder>
 	<Folder Name="/gresource/scn/">
-		<Project Path="gresource/scn/viewscn/viewscn.csproj"/>
+		<Project Path="gresource/scn/viewscn/viewscn.csproj" />
 	</Folder>
 	<Folder Name="/gresource/forastro/">
-		<Project Path="gresource/forastro/data/data.csproj"/>
+		<Project Path="gresource/forastro/data/data.csproj" />
 	</Folder>
 </Solution>

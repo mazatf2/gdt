@@ -7,11 +7,13 @@ let extension_api_dir = path.join(import.meta.dirname, `/godot_mono_extension_ap
 let gen_output_dir = path.join(import.meta.dirname, `/godot_mono_extension_api`)
 
 test('gen extension api', async () => {
-	await spawn('godot-mono', ['--dump-extension-api --headless'], {})
+	const sub = spawn('godot-mono', ['--dump-extension-api', '--headless'], {cwd: import.meta.dirname})
+	sub.stdout.pipe(process.stdout)
+	sub.stderr.pipe(process.stderr)
 })
 
 test('change version ', async () => {
-	let file = await fs.readFile('./extension_api.json')
+	let file = await fs.readFile(path.join(import.meta.dirname, './extension_api.json'))
 	let json = JSON.parse(file)
 	let keys = Object.keys(json)
 
@@ -33,5 +35,5 @@ test('change version ', async () => {
 })
 
 test('remove extension api', async () => {
-	await fs.rm('./extension_api.json')
+	await fs.rm(path.join(import.meta.dirname, './extension_api.json'))
 })

@@ -6,7 +6,7 @@
 		<Nullable>enable</Nullable>
 		<PublishAot>true</PublishAot>
 		<InvariantGlobalization>true</InvariantGlobalization>
-		<RootNamespace>gdt.gresource.tscn3.test</RootNamespace>
+		<RootNamespace>gdt.gresource.tscn3.parser3test</RootNamespace>
 	</PropertyGroup>
 	<ItemGroup>
 		<ProjectReference Include="../parser3/parser3.csproj"/>
