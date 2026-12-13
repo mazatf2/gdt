@@ -21,11 +21,11 @@ public class DocClassesIndexByFilename(string fileName, string className, string
 		return temp;
 	}
 
-	public static List<@class.@class> LoadAllToObj() {
+	public static List<Class> LoadAllToObj() {
 		var temp = JsonSerializer.Deserialize<Dict_string_DocClassesIndexByFilename>(File.OpenRead(_jsonPath));
-		var list = new List<@class.@class>();
+		var list = new List<Class>();
 		foreach (var xmlInfo in temp) {
-			var temp1 = @class.@class.Load(Path.Join(ChangeVersion.godotEngineRepoDir, xmlInfo.Value.RepoPath));
+			var temp1 = Class.Load(Path.Join(ChangeVersion.godotEngineRepoDir, xmlInfo.Value.RepoPath));
 			list.Add(temp1);
 		}
 

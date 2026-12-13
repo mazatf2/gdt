@@ -1,7 +1,6 @@
 using System.Diagnostics;
 using System.Runtime.CompilerServices;
 using gdt.gresource.forastro.data.res.godot_repos;
-using gdt.gresource.forastro.data.res.godot_repos.@class;
 using Microsoft.Extensions.FileSystemGlobbing;
 using Microsoft.Extensions.FileSystemGlobbing.Abstractions;
 
@@ -116,8 +115,8 @@ public class ChangeVersion {
 
 				var isDoc = gen.Current.Contains("<class name=");
 				if (isDoc) {
-					var doc = @class.Load(xmlPath);
-					output.Add(fileName, new(fileName: fileName, className: doc.name, repoPath: file.Path));
+					var doc = Class.Load(xmlPath);
+					output.Add(fileName, new(fileName: fileName, className: doc.Name, repoPath: file.Path));
 
 					break;
 				}

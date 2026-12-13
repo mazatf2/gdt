@@ -97,8 +97,8 @@ app.MapGet("/api/extension_api/builtin_class_sizes/{buildConfiguration}", (strin
 
 app.MapGet("/api/extension_api/header/", () => header);
 
-app.MapGet("/api/doc_api/", () => docClasses.Select(i => i.name));
-app.MapGet("/api/doc_api/{className}", (string className) => docClasses.Find(n => n.name == className));
+app.MapGet("/api/doc_api/", () => docClasses.Select(i => i.Name));
+app.MapGet("/api/doc_api/{className}", (string className) => docClasses.Find(n => n.Name == className));
 
 app.MapGet("/", () => "Hello World!");
 app.Run();
