@@ -1742,8 +1742,12 @@
 				"value": 44
 			},
 			{
-				"name": "PROPERTY_HINT_MAX",
+				"name": "PROPERTY_HINT_AUDIO_BUS",
 				"value": 45
+			},
+			{
+				"name": "PROPERTY_HINT_MAX",
+				"value": 46
 			}
 		]
 	},

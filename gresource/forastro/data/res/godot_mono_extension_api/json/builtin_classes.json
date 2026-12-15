@@ -538,7 +538,17 @@
 				"return_type": "bool"
 			},
 			{
+				"name": "<=",
+				"right_type": "bool",
+				"return_type": "bool"
+			},
+			{
 				"name": ">",
+				"right_type": "bool",
+				"return_type": "bool"
+			},
+			{
+				"name": ">=",
 				"right_type": "bool",
 				"return_type": "bool"
 			},
@@ -3461,6 +3471,14 @@
 				"is_const": true,
 				"is_static": false,
 				"hash": 3918633141
+			},
+			{
+				"name": "inverse",
+				"return_type": "Vector2",
+				"is_vararg": false,
+				"is_const": true,
+				"is_static": false,
+				"hash": 2428350749
 			},
 			{
 				"name": "posmod",
@@ -14982,7 +15000,7 @@
 				"hash": 2145562546,
 				"arguments": [
 					{
-						"name": "method",
+						"name": "callable",
 						"type": "Callable"
 					},
 					{
@@ -15020,7 +15038,7 @@
 				"hash": 2145562546,
 				"arguments": [
 					{
-						"name": "method",
+						"name": "callable",
 						"type": "Callable"
 					},
 					{
@@ -15232,7 +15250,7 @@
 				"hash": 4075186556,
 				"arguments": [
 					{
-						"name": "method",
+						"name": "callable",
 						"type": "Callable"
 					}
 				]
@@ -15246,7 +15264,7 @@
 				"hash": 4075186556,
 				"arguments": [
 					{
-						"name": "method",
+						"name": "callable",
 						"type": "Callable"
 					}
 				]
@@ -15260,7 +15278,7 @@
 				"hash": 4272450342,
 				"arguments": [
 					{
-						"name": "method",
+						"name": "callable",
 						"type": "Callable"
 					},
 					{
@@ -15279,7 +15297,7 @@
 				"hash": 4129521963,
 				"arguments": [
 					{
-						"name": "method",
+						"name": "callable",
 						"type": "Callable"
 					}
 				]
@@ -15293,7 +15311,7 @@
 				"hash": 4129521963,
 				"arguments": [
 					{
-						"name": "method",
+						"name": "callable",
 						"type": "Callable"
 					}
 				]

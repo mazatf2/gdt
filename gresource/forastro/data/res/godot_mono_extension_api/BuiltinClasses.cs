@@ -333,13 +333,13 @@ namespace gdt.gresource.forastro.data.res.godot_mono_extension_api.builtin_class
                 case "<<":
                     return Name.Mischievous;
                 case "<=":
-                    return Name.Sticky;
+                    return Name.Fluffy;
                 case "==":
                     return Name.Empty;
                 case ">":
-                    return Name.Fluffy;
+                    return Name.Tentacled;
                 case ">=":
-                    return Name.Indigo;
+                    return Name.Sticky;
                 case ">>":
                     return Name.Braggadocious;
                 case "^":
@@ -361,7 +361,7 @@ namespace gdt.gresource.forastro.data.res.godot_mono_extension_api.builtin_class
                 case "|":
                     return Name.The2;
                 case "~":
-                    return Name.Tentacled;
+                    return Name.Indigo;
             }
             throw new Exception("Cannot unmarshal type Name");
         }
@@ -400,16 +400,16 @@ namespace gdt.gresource.forastro.data.res.godot_mono_extension_api.builtin_class
                 case Name.Mischievous:
                     JsonSerializer.Serialize(writer, "<<", options);
                     return;
-                case Name.Sticky:
+                case Name.Fluffy:
                     JsonSerializer.Serialize(writer, "<=", options);
                     return;
                 case Name.Empty:
                     JsonSerializer.Serialize(writer, "==", options);
                     return;
-                case Name.Fluffy:
+                case Name.Tentacled:
                     JsonSerializer.Serialize(writer, ">", options);
                     return;
-                case Name.Indigo:
+                case Name.Sticky:
                     JsonSerializer.Serialize(writer, ">=", options);
                     return;
                 case Name.Braggadocious:
@@ -442,7 +442,7 @@ namespace gdt.gresource.forastro.data.res.godot_mono_extension_api.builtin_class
                 case Name.The2:
                     JsonSerializer.Serialize(writer, "|", options);
                     return;
-                case Name.Tentacled:
+                case Name.Indigo:
                     JsonSerializer.Serialize(writer, "~", options);
                     return;
             }

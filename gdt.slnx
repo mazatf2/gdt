@@ -29,7 +29,9 @@
 	<Folder Name="/gresource/scn/">
 		<Project Path="gresource/scn/viewscn/viewscn.csproj" />
 	</Folder>
+	<Folder Name="/gresource/" />
 	<Folder Name="/gresource/forastro/">
+		<File Path="gresource/forastro/themeextensions/ThemeExtensionsGenerator.cs" />
 		<Project Path="gresource/forastro/data/data.csproj" />
 	</Folder>
 </Solution>

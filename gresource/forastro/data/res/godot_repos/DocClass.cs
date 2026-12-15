@@ -10,7 +10,7 @@ public record Link {
 }
 
 public record Tutorials {
-	[XmlElement("link")] public Link[] Links;
+	[XmlElement("link")] public Link[] Children = [];
 }
 
 public record ConstructorReturn {
@@ -39,7 +39,7 @@ public record Constructor {
 }
 
 public record ConstructorsElement {
-	[XmlElement("constructor")] public Constructor[] Constructors;
+	[XmlElement("constructor")] public Constructor[] Children = [];
 }
 
 public record MethodReturn {
@@ -80,7 +80,7 @@ public record Method {
 }
 
 public record MethodsElement {
-	[XmlElement("method")] public Method[] Methods;
+	[XmlElement("method")] public Method[] Children = [];
 }
 
 public record Member {
@@ -104,7 +104,7 @@ public record Member {
 }
 
 public record MembersElement {
-	[XmlElement("member")] public Member[] Members;
+	[XmlElement("member")] public Member[] Children = [];
 }
 
 public record SignalParam {
@@ -127,7 +127,7 @@ public record Signal {
 }
 
 public record SignalsElement {
-	[XmlElement("signal")] public Signal[] Signals;
+	[XmlElement("signal")] public Signal[] Children = [];
 }
 
 public record Constant {
@@ -146,7 +146,7 @@ public record Constant {
 }
 
 public record ConstantsElement {
-	[XmlElement("constant")] public Constant[] Constants;
+	[XmlElement("constant")] public Constant[] Children = [];
 }
 
 public record AnnotationReturn {
@@ -175,7 +175,7 @@ public record Annotation {
 }
 
 public record AnnotationsElement {
-	[XmlElement("annotation")] public Annotation[] Annotations;
+	[XmlElement("annotation")] public Annotation[] Children = [];
 }
 
 public record ThemeItem {
@@ -190,7 +190,7 @@ public record ThemeItem {
 }
 
 public record ThemeItemsElement {
-	[XmlElement("theme_item")] public ThemeItem[] ThemeItems;
+	[XmlElement("theme_item")] public ThemeItem[] Children = [];
 }
 
 public record OperatorReturn {
@@ -219,7 +219,7 @@ public record Operator {
 }
 
 public record OperatorsElement {
-	[XmlElement("operator")] public Operator[] Operators;
+	[XmlElement("operator")] public Operator[] Children = [];
 }
 
 [XmlRoot("class")]
@@ -228,27 +228,27 @@ public record Class {
 	[XmlAttribute("inherits")] public string? Inherits;
 	[XmlAttribute("api_type")] public string? ApiType;
 	[XmlAttribute("version")] public float Version; //float? deprecated
-	[XmlIgnore] public bool VersionSpecified;
+	[XmlIgnore] private bool VersionSpecified;
 	[XmlAttribute("is_deprecated")] public bool IsDeprecated; //bool? deprecated
-	[XmlIgnore] public bool IsDeprecatedSpecified;
+	[XmlIgnore] private bool IsDeprecatedSpecified;
 	[XmlAttribute("is_experimental")] public bool IsExperimental; //bool? deprecated
-	[XmlIgnore] public bool IsExperimentalSpecified;
+	[XmlIgnore] private bool IsExperimentalSpecified;
 	[XmlAttribute("deprecated")] public string? Deprecated;
 	[XmlAttribute("experimental")] public string? Experimental;
 	[XmlAttribute("keywords")] public string? Keywords;
 
-	[XmlElement("brief_description")] public string BriefDescription;
-	[XmlElement("description")] public required string Description;
+	[XmlElement("brief_description")] public string BriefDescription = "";
+	[XmlElement("description")] public required string Description = "";
 
-	[XmlElement("tutorials")] public required Tutorials Tutorials;
-	[XmlElement("constructors")] public required ConstructorsElement Constructors;
-	[XmlElement("methods")] public required MethodsElement Methods;
-	[XmlElement("members")] public required MembersElement Members;
-	[XmlElement("signals")] public required SignalsElement Signals;
-	[XmlElement("constants")] public required ConstantsElement Constants;
-	[XmlElement("annotations")] public required AnnotationsElement Annotations;
-	[XmlElement("theme_items")] public required ThemeItemsElement ThemeItems;
-	[XmlElement("operators")] public required OperatorsElement Operators;
+	[XmlElement("tutorials")] public required Tutorials Tutorials = new();
+	[XmlElement("constructors")] public required ConstructorsElement Constructors = new();
+	[XmlElement("methods")] public required MethodsElement Methods = new();
+	[XmlElement("members")] public required MembersElement Members = new();
+	[XmlElement("signals")] public required SignalsElement Signals = new();
+	[XmlElement("constants")] public required ConstantsElement Constants = new();
+	[XmlElement("annotations")] public required AnnotationsElement Annotations = new();
+	[XmlElement("theme_items")] public required ThemeItemsElement ThemeItems = new();
+	[XmlElement("operators")] public required OperatorsElement Operators = new();
 
 	[XmlAttribute(Namespace = "http://www.w3.org/2001/XMLSchema-instance", AttributeName = "noNamespaceSchemaLocation")]
 	public string xsi_noNamespaceSchemaLocation = "DocClass.xsd";
@@ -268,7 +268,7 @@ class Testrun1 {
 			Description = "1",
 			BriefDescription = "1",
 			Tutorials = new() {
-				Links = [
+				Children = [
 					new() {
 						Title = "1",
 						TextContent = "1"
@@ -277,7 +277,7 @@ class Testrun1 {
 				]
 			},
 			Constructors = new() {
-				Constructors = [
+				Children = [
 					new Constructor {
 						Name = "1",
 						Qualifiers = "1",
@@ -300,31 +300,31 @@ class Testrun1 {
 				]
 			},
 			Methods = new() {
-				Methods = [
+				Children = [
 				]
 			},
 			Members = new() {
-				Members = [
+				Children = [
 				]
 			},
 			Signals = new() {
-				Signals = [
+				Children = [
 				]
 			},
 			Constants = new() {
-				Constants = [
+				Children = [
 				]
 			},
 			Annotations = new() {
-				Annotations = [
+				Children = [
 				]
 			},
 			ThemeItems = new() {
-				ThemeItems = [
+				Children = [
 				]
 			},
 			Operators = new() {
-				Operators = [
+				Children = [
 				]
 			},
 		};

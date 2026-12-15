@@ -33,7 +33,7 @@ public class ChangeVersion {
 		var tags = Process.Start(tagsInfo);
 		tags.WaitForExit();
 
-		var switchBranchInfo = new ProcessStartInfo("git", "checkout tags/4.7.2-stable") {
+		var switchBranchInfo = new ProcessStartInfo("git", "checkout tags/4.8-stable") {
 			WorkingDirectory = godotEngineRepoDir,
 		};
 		var switchBranch = Process.Start(switchBranchInfo);

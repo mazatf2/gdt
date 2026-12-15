@@ -104,6 +104,10 @@
 		"type": "ThemeDB"
 	},
 	{
+		"name": "TextureStreaming",
+		"type": "TextureStreaming"
+	},
+	{
 		"name": "EditorInterface",
 		"type": "EditorInterface"
 	},
